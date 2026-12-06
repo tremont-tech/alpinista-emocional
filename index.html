@@ -256,6 +256,35 @@ td b{color:var(--sky3);font-family:var(--ffd);font-size:1.1rem}
 /* solidaridad */
 .soli{background:var(--grad2);border:2px solid rgba(52,211,153,.35)}
 
+
+/* método */
+.mtn-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.mtn{background:#fff;border-radius:var(--r);padding:22px;box-shadow:var(--shadow);border:1px solid rgba(56,189,248,.18)}
+.mtn svg{width:100%;height:auto;max-height:110px;display:block;margin-bottom:10px}
+.mtn-n{display:block;font-size:.78rem;font-weight:800;letter-spacing:.05em;color:var(--emerald);text-transform:uppercase}
+.mtn h3{font-size:1.6rem;margin:4px 0 8px}
+.ticks{padding-left:0;list-style:none}.ticks li{position:relative;padding-left:26px;margin:8px 0}.ticks li::before{content:"✓";position:absolute;left:0;color:var(--emerald);font-weight:900}
+/* evidencia */
+.evid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:22px 0}
+.ev{background:#fff;border-radius:20px;padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.ev-n{font-family:var(--ffd);font-size:2.6rem;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ev-u{font-size:.78rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}
+.ev h3{font-size:1.1rem;margin:4px 0 6px}.ev p{font-size:.94rem;flex:1}.ev a{font-size:.85rem;font-weight:800;text-decoration:none;color:var(--emerald)}
+.combo{background:var(--grad2);border:2px solid rgba(52,211,153,.35);border-radius:var(--r);padding:22px;text-align:center}
+.combo-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:10px 0 14px}
+.combo-row span{background:#fff;border-radius:99px;padding:8px 14px;font-weight:800;font-size:.9rem;box-shadow:0 3px 10px -6px rgba(14,165,233,.5)}
+.combo-row i{font-style:normal;font-weight:900;color:var(--sky2)}.combo-row .res{background:var(--grad);color:#fff}
+/* canciones */
+.pl-head{display:flex;gap:12px;align-items:center;border-radius:16px;padding:14px;color:#fff;margin-bottom:12px}
+.pl-head span{font-size:2rem}.pl-head h3,.pl-head p{color:#fff;margin:0}
+.pl-head.calm{background:linear-gradient(120deg,#0ea5e9,#22d3ee)}.pl-head.happy{background:linear-gradient(120deg,#22c55e,#a3e635)}
+.songs{list-style:none;padding:0;margin:0;counter-reset:s}
+.songs li{counter-increment:s;display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px dashed #bae6fd}
+.songs li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--skyL);color:var(--sky3);font-weight:800;font-size:.85rem}
+.songs li div{flex:1;min-width:0;line-height:1.25}.songs li b{display:block;font-size:.95rem}.songs li span{font-size:.8rem;color:var(--muted)}
+.sbtn{flex:none;font-size:.75rem;font-weight:800;text-decoration:none;padding:7px 10px;border-radius:99px;color:#fff}
+.sbtn.yt{background:linear-gradient(120deg,#0ea5e9,#22d3ee)}.sbtn.sp{background:linear-gradient(120deg,#22c55e,#10b981)}
+@media(max-width:420px){.sbtn{padding:6px 8px;font-size:.7rem}}
 /* footer */
 footer{position:relative;z-index:1;background:#0b3553;color:#d7eefc;padding:56px 0 30px;margin-top:40px}
 footer a{color:#7dd3fc;text-decoration:none}
@@ -288,6 +317,7 @@ footer h3{color:#fff;font-size:1.05rem}
     <ul id="menu">
       <li><a href="#inicio">Inicio</a></li>
       <li><a href="#historia">Historia</a></li>
+      <li><a href="#metodo">Método</a></li>
       <li><a href="#estudio">Estudio</a></li>
       <li><a href="#naturaleza">Naturaleza</a></li>
       <li><a href="#instrumentos">Instrumentos</a></li>
@@ -412,6 +442,7 @@ footer h3{color:#fff;font-size:1.05rem}
         <p>El <b>1 de noviembre de 2021</b>, en Medellín, sufrí un accidente cerebrovascular y permanecí <b>19 días en coma</b>.</p>
         <p>Vino después un largo proceso de reconstrucción: hubo ansiedad, desánimo y, poco a poco, la serenidad volvió. Agradezco a Dios, a mi familia y a todas las personas que me acompañaron.</p>
         <p>En los sonidos, la música y las frecuencias encontré un apoyo para mi bienestar emocional. Por eso hoy lo comparto.</p>
+        <p><b>Gracias a Dios estoy aquí.</b> Cada día es una nueva oportunidad para acompañar a otras personas en su propio ascenso.</p>
       </div>
       <div class="mountains3">
         <div><b>Reconocer</b><br><span class="small">Mirar lo vivido sin culpas.</span></div>
@@ -429,6 +460,70 @@ footer h3{color:#fff;font-size:1.05rem}
         </video>
       </div>
       <p class="small muted" style="text-align:center;margin-top:8px">Video testimonial · El sonido se activa voluntariamente desde el reproductor.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÉTODO TREMONT ============ -->
+<section id="metodo">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;margin-bottom:28px">
+      <span class="eyebrow">Método Tremont</span>
+      <h2>El ascenso por las <span class="grad-text">Tres Montañas</span></h2>
+      <p class="lead" style="margin-inline:auto">El Método Tremont nace de la Pedagogía del Conflicto Emocional. Propone vivir el conflicto emocional como una oportunidad de aprendizaje: se recorre en tres momentos, como quien asciende tres montañas, hasta convertir lo vivido en fortaleza, sentido y proyecto de vida.</p>
+    </div>
+
+    <div class="mtn-cards">
+      <article class="mtn reveal">
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M5 66 L45 14 L62 34 L72 22 L115 66Z" fill="#7dd3fc"/><path d="M45 14 L53 25 L47 24 L41 29 L38 23Z" fill="#fff"/></svg>
+        <span class="mtn-n">Primera montaña · Campamentos 1–3</span>
+        <h3>Reconocer</h3>
+        <p>Mirar lo vivido sin culpas. Nombrar la emoción, ubicarla en el cuerpo y en la propia historia, y aceptar el punto exacto desde donde comienza el ascenso.</p>
+        <p class="small muted">Pregunta guía: ¿qué estoy sintiendo y qué me está diciendo?</p>
+      </article>
+      <article class="mtn reveal">
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M5 66 L38 26 L52 40 L70 10 L115 66Z" fill="#22d3ee"/><path d="M70 10 L78 23 L71 21 L65 26 L63 20Z" fill="#fff"/></svg>
+        <span class="mtn-n">Segunda montaña · Campamentos 4–6</span>
+        <h3>Resignificar</h3>
+        <p>Dar un nuevo sentido a la experiencia sin negar la dificultad. La persona deja de ser solo quien sufre el conflicto y se convierte en sujeto capaz de transformarlo.</p>
+        <p class="small muted">Pregunta guía: ¿qué puedo aprender y qué nuevo sentido elijo darle?</p>
+      </article>
+      <article class="mtn reveal">
+        <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M5 66 L50 8 L68 30 L80 18 L115 66Z" fill="#34d399"/><path d="M50 8 L59 20 L52 19 L46 24 L43 18Z" fill="#fff"/><circle cx="96" cy="14" r="7" fill="#fde68a"/></svg>
+        <span class="mtn-n">Tercera montaña · Campamentos 7–9</span>
+        <h3>Proyectar</h3>
+        <p>Elegir un paso posible con esperanza y llevar lo aprendido a las decisiones, a los vínculos y al proyecto de vida. Desde la cima se mira el camino recorrido con gratitud.</p>
+        <p class="small muted">Pregunta guía: ¿cuál es el próximo paso que hoy sí puedo dar?</p>
+      </article>
+    </div>
+
+    <div class="grid g2" style="margin-top:26px">
+      <div class="card reveal">
+        <span class="eyebrow">Base científica</span>
+        <h3>Teoría de la Subjetividad · Fernando González Rey</h3>
+        <p>El psicólogo cubano Fernando González Rey desarrolló, desde la perspectiva histórico-cultural iniciada por Vygotski, una teoría que entiende la subjetividad como una cualidad <b>simbólico-emocional</b> de la experiencia humana, configurada socialmente y situada en la historia de cada persona.</p>
+        <p>Dos de sus conceptos sostienen el método:</p>
+        <ul class="ticks">
+          <li><b>Sentidos subjetivos:</b> la unidad inseparable entre lo que sentimos y lo que significamos. Una misma experiencia produce sentidos distintos en cada persona.</li>
+          <li><b>Configuraciones subjetivas:</b> la forma en que esos sentidos se organizan. Algunas paralizan; otras abren nuevas posibilidades.</li>
+        </ul>
+        <p>Desde esta mirada, <b>reconocer</b> es identificar los sentidos que una vivencia ha producido; <b>resignificar</b> es generar sentidos nuevos como sujeto activo; y <b>proyectar</b> es dejar que esa nueva configuración oriente la vida.</p>
+      </div>
+      <div class="card reveal">
+        <span class="eyebrow">Base pedagógica</span>
+        <h3>Pedagogía del Conflicto Emocional</h3>
+        <p>Es una pedagogía emergente creada por la <b>Dra. Nelly Hodelín Amable</b> y el <b>Dr. Lenin Tremont Franco</b>, recogida en la obra <em>Pedagogía del conflicto emocional: bases para una educación emocional transformadora</em> (2023). Enseña a identificar, movilizar y transformar los conflictos emocionales en lugar de esconderlos.</p>
+        <p>Se nutre del enfoque histórico-cultural de Vygotski, del constructivismo de Piaget, del aprendizaje significativo de Ausubel, de la neurodidáctica y de la Teoría de la Subjetividad. Hoy sustenta estrategias de educación emocional que docentes e investigadores aplican en escuelas de Ecuador.</p>
+        <p class="small muted">En su primera formulación, las tres montañas se nombraron <b>Rendirse, Transformarse y Renacer</b>. Con la experiencia clínica y educativa evolucionaron hacia <b>Reconocer, Resignificar y Proyectar</b>.</p>
+      </div>
+    </div>
+
+    <div class="card soli reveal" style="margin-top:22px">
+      <div class="grid g3" style="gap:18px">
+        <div><h3>🏥 Clínica de Emociones</h3><p class="small">Espacio de aprendizaje, sanación y educación de las emociones donde se aplican el Método Tremont de las Tres Montañas, la Metodología Hodelín y la Pedagogía del Conflicto Emocional.</p></div>
+        <div><h3>🌱 Terapia de educación emocional</h3><p class="small">Acompañamiento que integra la Educación Emocional Interdisciplinar con técnicas para construir la identidad emocional de cada persona, en lo personal, lo familiar y lo laboral.</p></div>
+        <div><h3>🎧 Alpinista Emocional FM</h3><p class="small">La radio y este estudio de frecuencias llevan el método a cualquier lugar del mundo: sonido, respiración y reflexión para recorrer cada montaña a tu ritmo.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -455,6 +550,7 @@ footer h3{color:#fff;font-size:1.05rem}
           <span class="eyebrow" id="ciMount">Primera montaña · Reconocer</span>
           <h3 id="ciTitle">Campamento 1 · 174 Hz</h3>
           <p id="ciDesc" style="margin:0">Todo ascenso comienza por reconocer dónde estamos.</p>
+          <p id="ciTimbre" class="small" style="margin:6px 0 0;font-weight:800;color:var(--emerald)"></p>
         </div>
         <div class="camps" id="camps"></div>
 
@@ -570,10 +666,22 @@ footer h3{color:#fff;font-size:1.05rem}
   <div class="wrap">
     <div class="reveal">
       <span class="eyebrow">Canciones</span>
-      <h2>Música para el <span class="grad-text">camino</span></h2>
-      <p class="lead">Abre cada canción en YouTube o Spotify.</p>
+      <h2>Canciones con <span class="grad-text">respaldo científico</span></h2>
+      <p class="lead">Canciones conocidas que fueron medidas en estudios por su efecto en la calma y en la alegría. Toca cualquiera para escucharla en YouTube o en Spotify.</p>
     </div>
-    <div class="grid g3" id="songGrid"></div>
+    <div class="grid g2" style="align-items:start">
+      <div class="card playlist reveal">
+        <div class="pl-head calm"><span>🌊</span><div><h3>Para calmarte</h3><p class="small">Estudio de Mindlab International</p></div></div>
+        <p class="small">Los participantes resolvían rompecabezas difíciles mientras sensores medían su ritmo cardiaco, su presión arterial y su respiración. <b>«Weightless»</b>, creada por Marconi Union junto a terapeutas de sonido, redujo la ansiedad en un <b>65 %</b>.</p>
+        <ol class="songs" id="calmList"></ol>
+      </div>
+      <div class="card playlist reveal">
+        <div class="pl-head happy"><span>☀️</span><div><h3>Para alegrarte</h3><p class="small">Fórmula del Dr. Jacob Jolij, neurocientífico</p></div></div>
+        <p class="small">El Dr. Jolij analizó las canciones preferidas por los oyentes y encontró la «fórmula» del buen ánimo: un tempo cercano a <b>150 pulsaciones por minuto</b>, tonalidad mayor y letras positivas.</p>
+        <ol class="songs" id="happyList"></ol>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:14px">Cada botón abre la búsqueda de la canción en YouTube o Spotify. La música es una experiencia personal: elige la que mejor te acompañe.</p>
   </div>
 </section>
 
@@ -582,28 +690,30 @@ footer h3{color:#fff;font-size:1.05rem}
   <div class="wrap">
     <div class="reveal">
       <span class="eyebrow">Qué dice la ciencia</span>
-      <h2>Con <span class="grad-text">honestidad</span></h2>
-      <p class="lead">Las llamadas “frecuencias solfeggio” no vienen de hercios: el solfeo medieval de Guido de Arezzo usaba sílabas. El conjunto moderno lo popularizaron Joseph Puleo y Leonard Horowitz.</p>
+      <h2>Sonido, respiración y <span class="grad-text">bienestar</span></h2>
+      <p class="lead">Cada sesión combina cuatro elementos que la investigación asocia con la calma: música y tonos suaves, respiración lenta, sonidos de la naturaleza y cuencos. Juntos invitan al cuerpo a pasar del estado de alerta al de descanso.</p>
     </div>
-    <div class="facts">
-      <div class="fact"><h3>Seis más tres</h3><p class="small">El núcleo original son seis tonos (396 a 852 Hz). Los de 174, 285 y 963 Hz se añadieron después.</p></div>
-      <div class="fact"><h3>432 Hz</h3><p class="small">Afinar en 432 Hz solo cambia la nota de referencia (La), no todas las notas.</p></div>
-      <div class="fact"><h3>Sin evidencia clínica</h3><p class="small">No hay evidencia fiable de que 528 Hz repare el ADN ni de que 285 Hz restaure tejidos.</p></div>
-      <div class="fact"><h3>Pulsos binaurales</h3><p class="small">Requieren portadoras por debajo de unos 1000 Hz y diferencias menores de unos 30 Hz. Una revisión de 2023 sobre EEG halló resultados inconsistentes (5 a favor, 8 en contra, 1 mixto); un metaanálisis de 22 estudios reportó efectos favorables sobre la ansiedad.</p></div>
+    <div class="evid">
+      <article class="ev reveal"><b class="ev-n">104</b><span class="ev-u">ensayos clínicos</span><h3>La música reduce el estrés</h3><p>Un metaanálisis de 104 ensayos controlados, con 9.617 participantes, encontró que la música reduce el estrés en el cuerpo y en la mente. El efecto más claro fue sobre la frecuencia cardiaca.</p><a href="https://pubmed.ncbi.nlm.nih.gov/31167611/" target="_blank" rel="noopener">de Witte y col., 2020 ↗</a></article>
+      <article class="ev reveal"><b class="ev-n">6</b><span class="ev-u">respiraciones por minuto</span><h3>Respirar despacio calma el corazón</h3><p>A unas 6 respiraciones por minuto, el corazón y la respiración entran en sintonía. Un metaanálisis de 31 estudios mostró menor presión arterial, menor frecuencia cardiaca y mayor variabilidad cardiaca. Nuestra respiración guiada, de 4 segundos al inhalar y 6 al exhalar, sigue exactamente ese ritmo.</p><a href="https://link.springer.com/article/10.1007/s12671-023-02294-2" target="_blank" rel="noopener">Mindfulness, 2024 ↗</a></article>
+      <article class="ev reveal"><b class="ev-n">+</b><span class="ev-u">relajación y vigor</span><h3>Más calma, menos ansiedad</h3><p>Una revisión sistemática sobre la respiración lenta reportó más comodidad, relajación, agrado, vigor y estado de alerta, y menos ansiedad, depresión, enojo y confusión.</p><a href="https://pubmed.ncbi.nlm.nih.gov/30245619/" target="_blank" rel="noopener">Zaccaro y col., 2018 ↗</a></article>
+      <article class="ev reveal"><b class="ev-n">🌿</b><span class="ev-u">modo descanso</span><h3>La naturaleza activa el descanso</h3><p>Escuchar sonidos naturales aumentó la actividad del sistema nervioso de «descanso y digestión» y llevó la atención hacia fuera, lejos del pensamiento rumiante.</p><a href="https://www.bsms.ac.uk/about/news/2017/03-31-the-sound-of-nature-helps-us-relax.aspx" target="_blank" rel="noopener">Brighton &amp; Sussex Medical School, 2017 ↗</a></article>
+      <article class="ev reveal"><b class="ev-n">62</b><span class="ev-u">participantes</span><h3>Cuencos tibetanos</h3><p>Tras una meditación con cuencos, los participantes reportaron menos tensión, enojo, fatiga y ánimo decaído, y un mayor bienestar espiritual.</p><a href="https://pubmed.ncbi.nlm.nih.gov/27694559/" target="_blank" rel="noopener">Goldsby y col., 2017 ↗</a></article>
+      <article class="ev reveal"><b class="ev-n">528</b><span class="ev-u">Hz · 5 minutos</span><h3>Música afinada en 528 Hz</h3><p>En un estudio piloto con 9 personas, cinco minutos de música en 528 Hz redujeron el cortisol (hormona del estrés), aumentaron la oxitocina y bajaron la tensión y la ansiedad, frente a la misma música en 440 Hz.</p><a href="https://www.scirp.org/journal/paperinformation?paperid=87146" target="_blank" rel="noopener">Akimoto y col., 2018 ↗</a></article>
+      <article class="ev reveal"><b class="ev-n">22</b><span class="ev-u">estudios</span><h3>Pulsos binaurales y ansiedad</h3><p>Un metaanálisis de 22 estudios reportó efectos favorables de los pulsos binaurales sobre la ansiedad. Por eso el estudio los incluye y recomienda usar audífonos.</p><a href="https://pubmed.ncbi.nlm.nih.gov/30073406/" target="_blank" rel="noopener">Metaanálisis, 2019 ↗</a></article>
     </div>
-    <p class="note"><b>Lo mejor documentado:</b> escuchar sonido tranquilo mientras se respira despacio favorece la relajación.</p>
-    <div class="tbl-wrap reveal">
+    <div class="combo reveal">
+      <h3>Por qué combinarlos</h3>
+      <div class="combo-row">
+        <span>🎵 Frecuencia y música</span><i>+</i><span>🌬️ Respiración 4·6</span><i>+</i><span>🌿 Naturaleza</span><i>+</i><span>🥣 Cuencos</span><i>=</i><span class="res">Calma, bienestar y alegría</span>
+      </div>
+      <p class="small">Lo mejor documentado es que escuchar sonido tranquilo mientras se respira despacio favorece la relajación. Sobre esa base se construye cada campamento.</p>
+    </div>
+    <div class="tbl-wrap reveal" style="margin-top:22px">
       <table>
-        <thead><tr><th>Tono</th><th>Origen</th><th>Se le atribuye (creencia, no beneficio clínico demostrado)</th></tr></thead>
+        <thead><tr><th>Tono</th><th>Montaña</th><th>Intención en el ascenso</th></tr></thead>
         <tbody id="toneTable"></tbody>
       </table>
-    </div>
-    <div class="card sources" style="margin-top:20px">
-      <h3>Fuentes</h3>
-      <a href="https://science.howstuffworks.com/science-vs-myth/unexplained-phenomena/solfeggio-frequencies.htm" target="_blank" rel="noopener">HowStuffWorks · Solfeggio frequencies ↗</a>
-      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548/" target="_blank" rel="noopener">PMC · Revisión sobre pulsos binaurales y EEG (2023) ↗</a>
-      <a href="https://pubmed.ncbi.nlm.nih.gov/30073406/" target="_blank" rel="noopener">PubMed · Metaanálisis de pulsos binaurales ↗</a>
-      <a href="https://openpublichealthjournal.com/VOLUME/17/ELOCATOR/e18749445332258/FULLTEXT/" target="_blank" rel="noopener">The Open Public Health Journal · Artículo completo ↗</a>
     </div>
   </div>
 </section>
@@ -615,9 +725,9 @@ footer h3{color:#fff;font-size:1.05rem}
     <div class="reveal">
       <span class="eyebrow">Quiénes somos</span>
       <h2>Directores del <span class="grad-text">proyecto</span></h2>
-      <div class="person"><div class="av">N</div><div><b>Dra. Nelly Hodelín Amable</b><br><span class="small muted">Especialista en conducta, gestión de emociones y educación emocional.</span></div></div>
-      <div class="person"><div class="av">L</div><div><b>Dr. Lenin Tremont Franco</b><br><span class="small muted">Especialista en gestión de emociones, educación emocional y periodismo.</span></div></div>
-      <p>Vinculados a la Clínica de Emociones y a la Granja Eco-socioeducativa Las Tres Montañas. Nuestro método se organiza en tres montañas: <b>Reconocer</b> la experiencia emocional, <b>Resignificar</b> su sentido y <b>Proyectar</b> lo aprendido en decisiones y vínculos.</p>
+      <div class="person"><div class="av">N</div><div><b>Dra. Nelly Hodelín Amable</b><br><span class="small muted">Especialista en conducta, gestión de emociones y educación emocional. Fundadora de la Clínica de Emociones y creadora de la Metodología Hodelín.</span></div></div>
+      <div class="person"><div class="av">L</div><div><b>Dr. Lenin Tremont Franco</b><br><span class="small muted">PhD en Ciencias Pedagógicas. Especialista en gestión de emociones, educación emocional y periodismo. Creador del Método Tremont de las Tres Montañas.</span></div></div>
+      <p>Juntos crearon la Pedagogía del Conflicto Emocional. Están vinculados a la Clínica de Emociones y a la Granja Eco-socioeducativa Las Tres Montañas. Nuestro método se organiza en tres montañas: <b>Reconocer</b> la experiencia emocional, <b>Resignificar</b> su sentido y <b>Proyectar</b> lo aprendido en decisiones y vínculos.</p>
     </div>
   </div>
 </section>
@@ -691,7 +801,7 @@ footer h3{color:#fff;font-size:1.05rem}
     <div>
       <h3>Enlaces rápidos</h3>
       <ul class="flinks">
-        <li><a href="#inicio">Inicio</a></li><li><a href="#historia">Historia</a></li><li><a href="#estudio">Estudio</a></li><li><a href="#naturaleza">Naturaleza</a></li><li><a href="#instrumentos">Instrumentos</a></li><li><a href="#canciones">Canciones</a></li><li><a href="#ciencia">Ciencia</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#contacto">Contacto</a></li><li><a href="#solidaridad">Solidaridad</a></li>
+        <li><a href="#inicio">Inicio</a></li><li><a href="#historia">Historia</a></li><li><a href="#metodo">Método Tremont</a></li><li><a href="#estudio">Estudio</a></li><li><a href="#naturaleza">Naturaleza</a></li><li><a href="#instrumentos">Instrumentos</a></li><li><a href="#canciones">Canciones</a></li><li><a href="#ciencia">Ciencia</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#contacto">Contacto</a></li><li><a href="#solidaridad">Solidaridad</a></li>
       </ul>
     </div>
     <div>
@@ -716,12 +826,9 @@ const RADIO_STREAM = "";
 const ZENO_EMBED = "https://zeno.fm/player/alpinista-emocional-fm";
 const WA = "593995412232";
 // Canciones: reemplaza o añade tus enlaces reales de YouTube / Spotify.
-const SONGS = [
-  {t:"Alpinista Emocional en YouTube", d:"Canciones y frecuencias del proyecto", yt:"https://www.youtube.com/results?search_query=Alpinista+Emocional", sp:"https://open.spotify.com/search/Alpinista%20Emocional", e:"🎵"},
-  {t:"Radio 24 h · Zeno.FM", d:"Música de frecuencias todo el día", yt:"https://zeno.fm/radio/alpinista-emocional-fm/", sp:"", e:"📻"},
-  {t:"Alpinista Emocional en TikTok", d:"Videos, frases y respiraciones", yt:"https://www.tiktok.com/@alpinistaemocional", sp:"", e:"🎬"}
-];
-
+const SONG_SRC=(t,a)=>{const q=encodeURIComponent(t+" "+a);return {yt:"https://www.youtube.com/results?search_query="+q,sp:"https://open.spotify.com/search/"+q}};
+const CALM=[["Weightless","Marconi Union"],["Electra","Airstream"],["Mellomaniac (Chill Out Mix)","DJ Shah"],["Watermark","Enya"],["Strawberry Swing","Coldplay"],["Please Don't Go","Barcelona"],["Pure Shores","All Saints"],["Someone Like You","Adele"],["Canzonetta sull'aria","Mozart"],["We Can Fly","Rue du Soleil (Café del Mar)"]];
+const HAPPY=[["Don't Stop Me Now","Queen"],["Dancing Queen","ABBA"],["Good Vibrations","The Beach Boys"],["Uptown Girl","Billy Joel"],["Eye of the Tiger","Survivor"],["I'm a Believer","The Monkees"],["Girls Just Want to Have Fun","Cyndi Lauper"],["Livin' on a Prayer","Bon Jovi"],["I Will Survive","Gloria Gaynor"],["Walking on Sunshine","Katrina and the Waves"]];
 const CAMPS = [
   {n:1,hz:174,m:"Reconocer",o:"Primera",t:"Campamento base",d:"Todo ascenso comienza por reconocer dónde estamos."},
   {n:2,hz:285,m:"Reconocer",o:"Primera",t:"Sendero del cuidado",d:"Escuchar al cuerpo y permitirle descansar."},
@@ -732,17 +839,6 @@ const CAMPS = [
   {n:7,hz:741,m:"Proyectar",o:"Tercera",t:"Cresta de la claridad",d:"Elegir con calma el próximo paso."},
   {n:8,hz:852,m:"Proyectar",o:"Tercera",t:"Ladera de la intuición",d:"Confiar en la voz interior que orienta."},
   {n:9,hz:963,m:"Proyectar",o:"Tercera",t:"Cumbre de la esperanza",d:"Contemplar el camino recorrido con esperanza."}
-];
-const TONES = [
-  [174,"Añadido posterior","Alivio, sensación de seguridad"],
-  [285,"Añadido posterior","Regeneración de tejidos (sin evidencia)"],
-  [396,"Núcleo moderno (Puleo/Horowitz)","Liberar miedo y culpa"],
-  [417,"Núcleo moderno (Puleo/Horowitz)","Facilitar el cambio"],
-  [528,"Núcleo moderno (Puleo/Horowitz)","Transformación; “reparar el ADN” (sin evidencia)"],
-  [639,"Núcleo moderno (Puleo/Horowitz)","Armonía en las relaciones"],
-  [741,"Núcleo moderno (Puleo/Horowitz)","Expresión y búsqueda de soluciones"],
-  [852,"Núcleo moderno (Puleo/Horowitz)","Intuición, orden interior"],
-  [963,"Añadido posterior","Conexión espiritual, conciencia"]
 ];
 const GOALS = {ansiedad:{hz:396,bg:"rain",beat:10,name:"Lluvia"}, estres:{hz:174,bg:"ocean",beat:6,name:"Océano"}, bienestar:{hz:528,bg:"wind",beat:10,name:"Viento"}};
 const NATURE = [
@@ -937,35 +1033,83 @@ const INS={
       return 1.05})}
 };
 
-/* --- ESTUDIO --- */
+/* --- ESTUDIO: cada campamento tiene su propio timbre, manteniendo su frecuencia --- */
+const SC={penta:[1,9/8,5/4,3/2,5/3,2],minp:[1,6/5,4/3,3/2,9/5,2],lyd:[1,9/8,5/4,45/32,3/2,15/8,2],maj:[1,9/8,5/4,4/3,3/2,5/3,15/8,2],dor:[1,9/8,6/5,4/3,3/2,5/3,9/5,2]};
+const PRESETS=[
+  {name:"Raíz de la tierra · tambor de madera y bordón cálido",tone:[[1,1],[.5,.6],[2,.05]],trem:[.07,.2],pad:"warm",chord:[1,1.5,2],cut:520,pg:0.89,mel:"wood",scale:"penta",range:[330,700],rate:[2.2,4.5],mode:"walk",ma:0.55,hue:205},
+  {name:"Coro del cuidado · voces suaves y kalimba",tone:[[1,1],[2,.1]],trem:[.09,.12],pad:"choir",chord:[1,1.25,1.5],pg:0.97,mel:"kalimba",scale:"penta",range:[520,1050],rate:[.9,2.6],mode:"walk",ma:0.18,hue:190},
+  {name:"Paso de la calma · cuerdas y arpa",tone:[[1,1],[2,.08],[3,.03]],trem:[.06,.15],pad:"strings",chord:[1,1.2,1.5,2],pg:1.78,mel:"harp",scale:"minp",range:[300,800],rate:[1.2,3],mode:"walk",ma:0.4,hue:198},
+  {name:"Puente del cambio · sintetizador en movimiento",tone:[[1,1],[1.5,.07]],trem:[.12,.1],pad:"sweep",chord:[1,1.5,2.25],pg:1.78,mel:"pluck",scale:"dor",range:[300,700],rate:[.32,.42],mode:"arp",ma:0.13,hue:180},
+  {name:"Mirador del bienestar · vibráfono y piano eléctrico",tone:[[1,1],[2,.15],[3,.06]],trem:[.1,.1],pad:"vibes",chord:[1,1.25,1.5,2],pg:1.6,mel:"epiano",scale:"maj",range:[260,620],rate:[.6,1.6],mode:"walk",ma:0.08,hue:165},
+  {name:"Refugio de los vínculos · flautas en dúo y latido",tone:[[1,1],[1.25,.25]],trem:[.08,.12],pad:"flute",chord:[1,1.25,1.5],pg:0.9,mel:"flute",scale:"penta",range:[440,900],rate:[1.8,3.6],mode:"walk",ma:0.045,hue:155,pulse:true},
+  {name:"Cresta de la claridad · copas de cristal",tone:[[1,1],[2,.2]],trem:[.15,.08],pad:"glass",chord:[1,1.5,2,3],pg:1.28,mel:"glass",scale:"lyd",range:[700,1500],rate:[1,2.6],mode:"walk",ma:0.1,hue:195},
+  {name:"Ladera de la intuición · aire y campanas lejanas",tone:[[1,1],[3,.04]],trem:[.05,.22],pad:"air",chord:[1,1.5,2,2.5],pg:3.5,mel:"bell",scale:"minp",range:[600,1300],rate:[2,4.5],mode:"walk",ma:0.11,hue:210},
+  {name:"Cumbre de la esperanza · coro celestial y celesta",tone:[[1,1],[2,.15],[1.5,.1]],trem:[.07,.12],pad:"celestial",chord:[1,1.25,1.5,1.875,2],pg:0.7,mel:"celesta",scale:"lyd",range:[900,1900],rate:[.22,.32],mode:"arp",ma:0.075,hue:170}
+];
+function padLayer(v,dest,base,P){const ctx=v.ctx,ch=P.chord,O=(type,f,det=0)=>{const o=ctx.createOscillator();o.type=type;o.frequency.value=f;o.detune.value=det;v.src(o);return o};
+  switch(P.pad){
+    case "warm":{const lp=filt(ctx,"lowpass",P.cut||600,.7);lp.connect(dest);v.lfo(.04,150,lp.frequency);
+      ch.forEach((r,i)=>["triangle","sine"].forEach((ty,k)=>{const g=gain(ctx,.6/(1+i));O(ty,base*r,k?-5:5).connect(g).connect(lp)}));break}
+    case "strings":{const lp=filt(ctx,"lowpass",1300,.6);lp.connect(dest);v.lfo(.06,400,lp.frequency);
+      ch.forEach((r,i)=>[-9,0,9].forEach(c=>{const o=O("sawtooth",base*r,c+rnd(-2,2)),g=gain(ctx,.3/(1+i*.5));o.connect(g).connect(lp);v.lfo(rnd(4.5,5.5),3,o.detune)}));break}
+    case "choir":case "celestial":{const mix=gain(ctx,1);mix.connect(dest);v.lfo(.05,.25,mix.gain);
+      const fs=[[800,1],[1150,.6],[2900,.25]].map(([f,a])=>{const b=filt(ctx,"bandpass",f,9),g=gain(ctx,a*3);b.connect(g).connect(mix);return b});
+      ch.forEach(r=>[-6,6].forEach(c=>{let f=base*r;while(f>320)f/=2;const o=O("sawtooth",f,c);fs.forEach(b=>o.connect(b));v.lfo(rnd(4.8,5.6),7,o.detune)}));
+      if(P.pad==="celestial")ch.forEach(r=>{let f=base*r*4;while(f>3000)f/=2;const g=gain(ctx,.05);O("sine",f).connect(g).connect(dest);v.lfo(rnd(.1,.3),.04,g.gain)});break}
+    case "sweep":{const lp=filt(ctx,"lowpass",700,7);lp.connect(dest);v.lfo(.11,550,lp.frequency);v.lfo(.037,250,lp.frequency);
+      ch.forEach((r,i)=>[-7,7].forEach(c=>{const g=gain(ctx,.32/(1+i*.5));O("sawtooth",base*r,c).connect(g).connect(lp)}));break}
+    case "vibes":{const tr=gain(ctx,.7);tr.connect(dest);v.lfo(3.6,.3,tr.gain);
+      ch.forEach((r,i)=>{const g=gain(ctx,.5/(1+i*.4));O("sine",base*r*2).connect(g).connect(tr);const g2=gain(ctx,.035);O("sine",base*r*8).connect(g2).connect(tr)});break}
+    case "flute":{ch.forEach((r,i)=>{const f=base*r*2,o=O("sine",f),g=gain(ctx,.42/(1+i*.4));o.connect(g).connect(dest);v.lfo(5+i*.3,f*.004,o.frequency);v.lfo(rnd(.05,.12),.15,g.gain)});
+      const n=v.noise("pink"),bp=filt(ctx,"bandpass",base*4,1.5),g=gain(ctx,.08);n.connect(bp).connect(g).connect(dest);break}
+    case "glass":{ch.forEach((r,i)=>[1,2,3.01].forEach((h,k)=>{const amp=(.36/(1+i*.4))/(1+k*3),g=gain(ctx,amp);O("sine",base*r*2*h).connect(g).connect(dest);v.lfo(rnd(.08,.3),amp*.8,g.gain)}));break}
+    case "air":{const n=v.noise("pink");ch.forEach((r,i)=>{const b=filt(ctx,"bandpass",base*r*2,40),g=gain(ctx,3/(1+i*.3));n.connect(b).connect(g).connect(dest);v.lfo(rnd(.05,.15),1.5,g.gain)});
+      ch.forEach(r=>{const g=gain(ctx,.12);O("sine",base*r).connect(g).connect(dest)});break}
+  }}
+const MEL={
+  wood(v,d,t,f,a,p){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(d);[[1,1,.9],[4,.25,.08],[10,.06,.03]].forEach(([r,w,dc])=>{const o=ctx.createOscillator();o.frequency.value=f*r;const g=gain(ctx,0);o.connect(g).connect(pn);env(g,t,.003,a*w,dc);o.start(t);o.stop(t+dc+.1)})},
+  kalimba(v,d,t,f,a,p){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(d);const o=ctx.createOscillator(),g=gain(ctx,0);o.type="triangle";o.frequency.value=f;o.connect(g).connect(pn);env(g,t,.003,a,1.6);o.start(t);o.stop(t+1.8);const tn=ctx.createOscillator(),g2=gain(ctx,0);tn.frequency.value=f*6.2;tn.connect(g2).connect(pn);env(g2,t,.001,a*.3,.07);tn.start(t);tn.stop(t+.1)},
+  harp(v,d,t,f,a,p){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(d);const o=ctx.createOscillator(),lp=filt(ctx,"lowpass",3500,1),g=gain(ctx,0);o.type="sawtooth";o.frequency.value=f;lp.frequency.setValueAtTime(3500,t);lp.frequency.exponentialRampToValueAtTime(350,t+1.4);o.connect(lp).connect(g).connect(pn);env(g,t,.004,a*.8,2.6);o.start(t);o.stop(t+2.8)},
+  pluck(v,d,t,f,a,p){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(d);const o=ctx.createOscillator(),lp=filt(ctx,"lowpass",2200,4),g=gain(ctx,0);o.type="square";o.frequency.value=f;lp.frequency.setValueAtTime(2200,t);lp.frequency.exponentialRampToValueAtTime(260,t+.45);o.connect(lp).connect(g).connect(pn);env(g,t,.003,a*.7,.7);o.start(t);o.stop(t+.8)},
+  epiano(v,d,t,f,a,p){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(d);const c=ctx.createOscillator(),m=ctx.createOscillator(),mg=gain(ctx,0),g=gain(ctx,0);c.frequency.value=f;m.frequency.value=f;m.connect(mg).connect(c.frequency);mg.gain.setValueAtTime(f*1.6,t);mg.gain.exponentialRampToValueAtTime(f*.05,t+1.2);c.connect(g).connect(pn);env(g,t,.004,a,2.8);[c,m].forEach(n=>{n.start(t);n.stop(t+3)})},
+  flute(v,d,t,f,a,p){const ctx=v.ctx,pn=pan(ctx,p),dur=rnd(1.1,2.2);pn.connect(d);const o=ctx.createOscillator(),g=gain(ctx,0),vb=ctx.createOscillator(),vg=gain(ctx,0);o.frequency.value=f;vb.frequency.value=5.3;vb.connect(vg).connect(o.frequency);vg.gain.setValueAtTime(0,t);vg.gain.linearRampToValueAtTime(f*.007,t+.5);o.connect(g).connect(pn);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(a,t+.18);g.gain.setValueAtTime(a,t+dur-.4);g.gain.linearRampToValueAtTime(0,t+dur);[o,vb].forEach(n=>{n.start(t);n.stop(t+dur+.05)});burst(v,pn,t,"white","bandpass",f*2,2,a*.25,.15,dur-.2)},
+  glass(v,d,t,f,a,p){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(d);[[1,1,4],[2.32,.3,2.5],[4.25,.12,1.5]].forEach(([r,w,dc])=>{const o=ctx.createOscillator();o.frequency.value=f*r;const g=gain(ctx,0);o.connect(g).connect(pn);env(g,t,.03,a*w,dc);o.start(t);o.stop(t+dc+.2)})},
+  bell(v,d,t,f,a,p){bell(v,d,t,f,a,rnd(4,6),p)},
+  celesta(v,d,t,f,a,p){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(d);[[1,1,1.3],[2,.3,.6],[3,.1,.3]].forEach(([r,w,dc])=>{const o=ctx.createOscillator();o.frequency.value=f*r;const g=gain(ctx,0);o.connect(g).connect(pn);env(g,t,.002,a*w,dc);o.start(t);o.stop(t+dc+.1)})}
+};
 function studioGraph(v,s){
-  const ctx=v.ctx,o=v.out,P={};
-  // frecuencia principal + binaural
-  const toneG=gain(ctx,s.tone*.16),trem=gain(ctx,1);P.tone=toneG;toneG.connect(trem).connect(o);v.lfo(.1,.12,trem.gain); // respiración lenta del tono
+  const ctx=v.ctx,o=v.out,P={},PR=PRESETS[s.camp]||PRESETS[0];
+  // tono principal: la frecuencia del campamento (binaural en la fundamental) + armónicos propios del timbre
+  const toneG=gain(ctx,s.tone*.16),trem=gain(ctx,1);P.tone=toneG;toneG.connect(trem).connect(o);v.lfo(PR.trem[0],PR.trem[1],trem.gain);
   const merger=ctx.createChannelMerger(2);merger.connect(toneG);
   const oL=ctx.createOscillator(),oR=ctx.createOscillator();oL.frequency.value=s.hz;oR.frequency.value=s.hz+(s.beat||0);
   oL.connect(merger,0,0);oR.connect(merger,0,1);v.src(oL);v.src(oR);
-  // colchón
-  const base=s.hz>=200?s.hz/2:s.hz,padF=filt(ctx,"lowpass",900,.8),padG=gain(ctx,s.pad*.045);P.pad=padG;padF.connect(padG).connect(o);padG.connect(v.send);
-  v.lfo(.045,350,padF.frequency);
-  [1,1.5,2,3].forEach((r,i)=>[-4,4].forEach(c=>{const os=ctx.createOscillator();os.type=i<2?"sawtooth":"triangle";os.frequency.value=base*r;os.detune.value=c+rnd(-2,2);const g=gain(ctx,1/(1+i));os.connect(g).connect(padF);v.src(os)}));
+  PR.tone.slice(1).forEach(([r,w])=>{const os=ctx.createOscillator();os.frequency.value=s.hz*r;const g=gain(ctx,w);os.connect(g).connect(toneG);v.src(os)});
+  // colchón con el carácter del campamento
+  const base=s.hz>=200?s.hz/2:s.hz,padG=gain(ctx,s.pad*.045*PR.pg);P.pad=padG;padG.connect(o);padG.connect(v.send);P.pg=PR.pg;
+  padLayer(v,padG,base,PR);
   // ambiente
   const an=v.noise("pink"),ab=filt(ctx,"bandpass",520,.6),ag=gain(ctx,s.amb*.13);P.amb=ag;an.connect(ab).connect(ag).connect(v.send);ag.connect(o);v.lfo(.03,260,ab.frequency);
   // brillo
   const shG=gain(ctx,s.shine*.018);P.shine=shG;shG.connect(o);shG.connect(v.send);
   [4,6].forEach(r=>{const f=s.hz*r;if(f>9000)return;const os=ctx.createOscillator();os.frequency.value=f;const g=gain(ctx,.5);os.connect(g).connect(shG);v.lfo(rnd(.12,.25),.45,g.gain);v.src(os)});
-  // eco (delay estéreo con realimentación)
+  // eco
   const dIn=gain(ctx,1),dl=ctx.createDelay(2),dr=ctx.createDelay(2),fb=gain(ctx,.25+s.echo*.35),wet=gain(ctx,s.echo*.55),dlp=filt(ctx,"lowpass",3500);
   dl.delayTime.value=.42;dr.delayTime.value=.63;dIn.connect(dl);dl.connect(dlp).connect(dr);dr.connect(fb).connect(dl);
   const mg=ctx.createChannelMerger(2);dl.connect(mg,0,0);dr.connect(mg,0,1);mg.connect(wet).connect(o);P.wet=wet;P.fb=fb;
   P.send=v.sendBus;v.sendBus.gain.value=.25+s.echo*.6;
-  // campanas
-  const scale=[1,9/8,5/4,3/2,5/3,2];let bf=s.hz;while(bf<700)bf*=2;while(bf>1400)bf/=2;
-  P.bellsLv=s.bells;
-  v.every(t=>{const lv=P.bellsLv;if(lv>.01){const f=bf*pick(scale)*(Math.random()<.3?2:1);const bg=gain(ctx,1);bg.connect(o);bg.connect(dIn);bell(v,bg,t,f,.07*lv,rnd(3,5),rnd(-.8,.8))}return rnd(1.6,5.5)});
+  // melodía / campanas con el instrumento del campamento
+  const sc=SC[PR.scale];let mb=s.hz;while(mb<PR.range[0])mb*=2;while(mb>PR.range[1])mb/=2;
+  const melBus=gain(ctx,1);melBus.connect(o);melBus.connect(dIn);
+  P.bellsLv=s.bells;let idx=2,step=0;
+  v.every(t=>{const lv=P.bellsLv;let f,next;
+    if(PR.mode==="arp"){const n=sc.length;f=mb*sc[step%n];next=step%n===n-1?rnd(1.8,3.2):rnd(PR.rate[0],PR.rate[1]);step++}
+    else{idx=clamp(idx+Math.round(rnd(-2.2,2.2)),0,sc.length-1);f=mb*sc[idx];next=Math.random()<.15?rnd(PR.rate[1],PR.rate[1]*2):rnd(PR.rate[0],PR.rate[1])}
+    if(lv>.01)MEL[PR.mel](v,melBus,t,f,PR.ma*lv*1.4,rnd(-.6,.6));return next});
+  // latido suave (campamento de los vínculos)
+  if(PR.pulse){let k=0;v.every(t=>{const strong=k++%2===0,os=ctx.createOscillator(),g=gain(ctx,0);os.frequency.setValueAtTime(strong?70:62,t);os.frequency.exponentialRampToValueAtTime(42,t+.25);os.connect(g).connect(o);env(g,t,.01,(strong?.09:.06)*(.3+s.pad),.5);os.start(t);os.stop(t+.7);return strong?.32:.78})}
   // cuencos
-  P.bowlLv=s.bowl;P.bowlType=s.bowlType;
-  let bowlF=s.hz;while(bowlF>330)bowlF/=2;
+  P.bowlLv=s.bowl;P.bowlType=s.bowlType;let bowlF=s.hz;while(bowlF>330)bowlF/=2;
   v.every(t=>{if(P.bowlType!=="off"&&P.bowlLv>.01)bowl(v,o,t,bowlF,P.bowlType,.32*P.bowlLv,rnd(-.3,.3));return rnd(9,14)});
   // fondo de naturaleza
   if(s.bg&&s.bg!=="none"&&NAT[s.bg]){const bgG=gain(ctx,.75);bgG.connect(o);NAT[s.bg](v,bgG,1)}
@@ -1006,7 +1150,7 @@ $("#miniStop").onclick=stopAll;
    ESTUDIO - ESTADO Y UI
    ========================================================= */
 const state={camp:0,hz:174,beat:10,bg:"rain",tone:.6,bowl:.5,bowlType:"quartz",pad:.55,amb:.45,bells:.4,shine:.4,echo:.55,phrase:"Un paso a la vez, sigo subiendo.",mark:"@alpinistaemocional",anim:false,animT:0};
-function studioSettings(){return {hz:state.hz,beat:state.beat,bg:state.bg,tone:state.tone,bowl:state.bowl,bowlType:state.bowlType,pad:state.pad,amb:state.amb,bells:state.bells,shine:state.shine,echo:state.echo}}
+function studioSettings(){return {camp:state.camp,hz:state.hz,beat:state.beat,bg:state.bg,tone:state.tone,bowl:state.bowl,bowlType:state.bowlType,pad:state.pad,amb:state.amb,bells:state.bells,shine:state.shine,echo:state.echo}}
 let studioP=null;
 function startStudio(){const ctx=ac();if(active.studio){active.studio.stop(1.2)}const v=new Voice(ctx,MASTER,1);studioP=studioGraph(v,studioSettings());active.studio=v;$("#playStudio").textContent="❚❚ Pausar";updateMini()}
 function stopStudio(){if(active.studio){active.studio.stop(1.2);active.studio=null;studioP=null}$("#playStudio").textContent="▶ Escuchar campamento";updateMini()}
@@ -1014,7 +1158,7 @@ function restartIfPlaying(){if(active.studio)startStudio()}
 const campsEl=$("#camps");
 CAMPS.forEach((c,i)=>{const b=document.createElement("button");b.className="camp";b.dataset.m=c.m;b.innerHTML=`<span class="mt">${c.m}</span><b>${c.hz} Hz</b><small>Campamento ${c.n}</small>`;b.onclick=()=>selectCamp(i,true);campsEl.appendChild(b)});
 function selectCamp(i,restart){state.camp=i;state.hz=CAMPS[i].hz;$$(".camp").forEach((b,j)=>b.classList.toggle("on",j===i));const c=CAMPS[i];
-  $("#ciMount").textContent=`${c.o} montaña · ${c.m}`;$("#ciTitle").textContent=`Campamento ${c.n} · ${c.hz} Hz`;$("#ciDesc").textContent=c.d;state.animT=performance.now();if(restart)restartIfPlaying()}
+  $("#ciMount").textContent=`${c.o} montaña · ${c.m}`;$("#ciTitle").textContent=`Campamento ${c.n} · ${c.hz} Hz`;$("#ciDesc").textContent=c.d;$("#ciTimbre").textContent="🎼 Timbre: "+PRESETS[i].name;state.animT=performance.now();if(restart)restartIfPlaying()}
 selectCamp(0,false);
 function segInit(id,key,cb){$$("#"+id+" button").forEach(b=>b.onclick=()=>{$$("#"+id+" button").forEach(x=>x.classList.toggle("on",x===b));state[key]=key==="beat"?+b.dataset.v:b.dataset.v;cb&&cb()})}
 function segSet(id,val){$$("#"+id+" button").forEach(x=>x.classList.toggle("on",x.dataset.v==String(val)))}
@@ -1024,7 +1168,7 @@ $("#goal").onchange=e=>applyGoal(e.target.value);
 const live=(id,key,fn)=>$("#"+id).addEventListener("input",e=>{state[key]=e.target.value/100;if(studioP)fn(studioP,state[key])});
 const T=(p,v)=>p.setTargetAtTime(v,AC.currentTime,.12);
 live("toneVol","tone",(P,v)=>T(P.tone.gain,v*.16));
-live("lPad","pad",(P,v)=>T(P.pad.gain,v*.045));
+live("lPad","pad",(P,v)=>T(P.pad.gain,v*.045*P.pg));
 live("lAmb","amb",(P,v)=>T(P.amb.gain,v*.13));
 live("lShine","shine",(P,v)=>T(P.shine.gain,v*.018));
 live("lBells","bells",(P,v)=>{P.bellsLv=v});
@@ -1120,8 +1264,10 @@ $("#saveLog").onclick=()=>{const L=store.get("ae_registros",[]);const ml={ansied
 /* =========================================================
    CANCIONES, TABLA, CONTACTO, RADIO
    ========================================================= */
-$("#songGrid").innerHTML=SONGS.map(s=>`<div class="card song reveal"><div class="cover">${s.e}</div><h3>${s.t}</h3><p class="small muted" style="margin:0">${s.d}</p><div class="btns">${s.yt?`<a class="btn sm" href="${s.yt}" target="_blank" rel="noopener">${/youtube/.test(s.yt)?"▶ YouTube":"Abrir ↗"}</a>`:""}${s.sp?`<a class="btn green sm" href="${s.sp}" target="_blank" rel="noopener">Spotify</a>`:""}</div></div>`).join("");
-$("#toneTable").innerHTML=TONES.map(([h,o,a])=>`<tr><td><b>${h} Hz</b></td><td>${o}</td><td>${a}</td></tr>`).join("");
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const songLi=([t,a])=>{const u=SONG_SRC(t,a);return `<li><div><b>${esc(t)}</b><span>${esc(a)}</span></div><a class="sbtn yt" href="${u.yt}" target="_blank" rel="noopener" aria-label="Escuchar ${esc(t)} en YouTube">▶ YouTube</a><a class="sbtn sp" href="${u.sp}" target="_blank" rel="noopener" aria-label="Escuchar ${esc(t)} en Spotify">Spotify</a></li>`};
+$("#calmList").innerHTML=CALM.map(songLi).join("");$("#happyList").innerHTML=HAPPY.map(songLi).join("");
+$("#toneTable").innerHTML=CAMPS.map(c=>`<tr><td><b>${c.hz} Hz</b></td><td>${c.m}</td><td>${c.t}: ${c.d}</td></tr>`).join("");
 $$("[data-copy]").forEach(b=>b.onclick=()=>copy(b.dataset.copy));
 $("#waHelp").href=`https://wa.me/${WA}?text=${encodeURIComponent("Hola, Alpinista Emocional. Me gustaría recibir orientación sobre los recursos gratuitos.")}`;
 $("#waSupport").href=`https://wa.me/${WA}?text=${encodeURIComponent("Hola, Alpinista Emocional. Quisiera saber cómo apoyar voluntariamente su labor.")}`;
@@ -1171,7 +1317,7 @@ function drawStage(t){const c=CAMPS[state.camp];
   // espectro radial
   const N=120;for(let i=0;i<N;i++){const k=Math.floor(2+Math.pow(i/N,1.6)*300),val=(ANALYSER&&anyPlaying()?fdata[k]/255:0.05+Math.sin(t*.002+i*.3)*.03),a=i/N*Math.PI*2-Math.PI/2,len=10+val*150;
     const x1=ox+Math.cos(a)*(R*.82),y1=oy+Math.sin(a)*(R*.82),x2=ox+Math.cos(a)*(R*.82+len),y2=oy+Math.sin(a)*(R*.82+len);
-    cx.strokeStyle=`hsl(${195-i/N*55+val*20},90%,${48+val*12}%)`;cx.lineWidth=4;cx.lineCap="round";cx.beginPath();cx.moveTo(x1,y1);cx.lineTo(x2,y2);cx.stroke()}
+    cx.strokeStyle=`hsl(${PRESETS[state.camp].hue-i/N*55+val*20},90%,${48+val*12}%)`;cx.lineWidth=4;cx.lineCap="round";cx.beginPath();cx.moveTo(x1,y1);cx.lineTo(x2,y2);cx.stroke()}
   // orbe
   const og=cx.createRadialGradient(ox-R*.25,oy-R*.3,R*.1,ox,oy,R*.8);og.addColorStop(0,"#ffffff");og.addColorStop(.5,"#7dd3fc");og.addColorStop(1,"#10b981");cx.beginPath();cx.arc(ox,oy,R*.8,0,7);cx.fillStyle=og;cx.shadowColor="rgba(56,189,248,.8)";cx.shadowBlur=30+LV*60;cx.fill();cx.shadowBlur=0;
   cx.fillStyle="#fff";cx.textAlign="center";cx.font="700 64px Fraunces, Georgia, serif";cx.fillText(c.hz,ox,oy+10);cx.font="800 24px Nunito, sans-serif";cx.fillText("Hz"+(state.beat?" · "+state.beat+" Hz binaural":""),ox,oy+46);
