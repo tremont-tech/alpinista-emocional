@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alpinista Emocional FM · Frecuencias de las Tres Montañas</title>
+<meta name="description" content="Estudio de frecuencias, sonidos de la naturaleza e instrumentos de sanación, radio en vivo 24 horas, video para TikTok y descarga en WAV. Acceso gratuito desde cualquier lugar del mundo.">
+<meta name="theme-color" content="#0ea5e9">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alpinista Emocional FM · Frecuencias de las Tres Montañas">
+<meta property="og:description" content="Reconocer, Resignificar y Proyectar. Frecuencias, naturaleza, respiración guiada y radio 24 h. Gratis para todo el mundo.">
+<meta property="og:image" content="https://alpinista-emocional-fm.tremoniaco.workers.dev/logo.png">
+<meta property="og:url" content="https://tremont-tech.github.io/alpinista-emocional/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://alpinista-emocional-fm.tremoniaco.workers.dev/logo.png">
+<link rel="apple-touch-icon" href="https://alpinista-emocional-fm.tremoniaco.workers.dev/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3fbff; --white:#ffffff;
+  --ink:#0b3553; --ink2:#2b5876; --muted:#5b7a91;
+  --sky:#38bdf8; --sky2:#0ea5e9; --sky3:#0284c7; --skyL:#e0f4ff;
+  --green:#22c55e; --mint:#34d399; --emerald:#10b981; --greenL:#dcfce7; --lime:#a3e635;
+  --grad:linear-gradient(120deg,#0ea5e9 0%,#22d3ee 45%,#34d399 100%);
+  --grad2:linear-gradient(135deg,#e0f4ff 0%,#ffffff 50%,#dcfce7 100%);
+  --shadow:0 10px 30px -12px rgba(14,165,233,.35),0 4px 14px -6px rgba(16,185,129,.18);
+  --r:22px; --lvl:0;
+  --ff:'Nunito',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --ffd:'Fraunces',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:var(--ff);color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video,iframe{max-width:100%;display:block}
+a{color:var(--sky3)}
+h1,h2,h3{font-family:var(--ffd);line-height:1.15;margin:0 0 .5em;color:var(--ink)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+section{position:relative;padding:clamp(64px,9vw,110px) 0;z-index:1}
+.eyebrow{display:inline-block;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--emerald);background:var(--greenL);padding:.35em .9em;border-radius:99px;margin-bottom:14px}
+.lead{font-size:1.12rem;color:var(--ink2);max-width:70ch}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+
+/* fondo animado */
+#bgfx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+/* nav */
+header.top{position:sticky;top:0;z-index:50;backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);background:rgba(255,255,255,.78);border-bottom:1px solid rgba(14,165,233,.15)}
+.nav{display:flex;align-items:center;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800}
+.brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;box-shadow:0 0 calc(6px + var(--lvl)*26px) rgba(56,189,248,calc(.35 + var(--lvl)*.6));transition:box-shadow .1s}
+.brand span{font-family:var(--ffd);font-size:1.05rem;line-height:1.1;white-space:nowrap}
+.brand small{display:block;font-family:var(--ff);font-weight:700;font-size:.7rem;color:var(--emerald);letter-spacing:.08em}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{display:block;white-space:nowrap;padding:8px 10px;border-radius:12px;text-decoration:none;color:var(--ink2);font-weight:700;font-size:.9rem;transition:.2s}
+.nav ul a:hover,.nav ul a.on{background:var(--skyL);color:var(--sky3)}
+.burger{display:none;margin-left:auto;background:var(--skyL);border:0;width:44px;height:44px;border-radius:12px;cursor:pointer}
+.burger i{display:block;width:20px;height:2px;background:var(--sky3);margin:4px auto;border-radius:2px;transition:.25s}
+.live-dot{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:800;color:var(--emerald);background:#fff;border:1px solid var(--greenL);padding:6px 10px;border-radius:99px;margin-left:8px;cursor:pointer;white-space:nowrap}
+.live-dot b{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+@media(max-width:1240px){
+  .burger{display:block}
+  .nav ul{position:fixed;top:66px;left:0;right:0;flex-direction:column;background:rgba(255,255,255,.97);padding:10px 4%;gap:0;transform:translateY(-120%);transition:transform .35s ease;box-shadow:var(--shadow);max-height:calc(100vh - 66px);overflow:auto}
+  .nav ul.open{transform:none}
+  .nav ul a{padding:13px 12px;font-size:1rem}
+  .live-dot{display:none}
+}
+
+/* botones */
+.btn{--c:var(--sky2);display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 .98rem var(--ff);padding:13px 22px;border-radius:99px;border:0;cursor:pointer;text-decoration:none;color:#fff;background:var(--grad);background-size:160% 160%;box-shadow:0 8px 20px -8px rgba(14,165,233,.7);transition:transform .18s,box-shadow .18s,background-position .5s;min-height:46px}
+.btn:hover{transform:translateY(-2px);background-position:100% 0;box-shadow:0 12px 26px -8px rgba(16,185,129,.6)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:#fff;color:var(--sky3);border:2px solid var(--sky);box-shadow:none}
+.btn.ghost:hover{background:var(--skyL)}
+.btn.green{background:linear-gradient(120deg,#22c55e,#10b981)}
+.btn.wa{background:linear-gradient(120deg,#25d366,#128c7e)}
+.btn.dark{background:linear-gradient(120deg,#0b3553,#0e7490)}
+.btn.sm{padding:9px 16px;font-size:.88rem;min-height:38px}
+.btn[disabled]{opacity:.5;pointer-events:none}
+.btn.rec{background:linear-gradient(120deg,#f43f5e,#fb7185)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* tarjetas */
+.card{background:rgba(255,255,255,.88);border-radius:var(--r);padding:clamp(20px,3vw,32px);box-shadow:var(--shadow);border:1px solid rgba(56,189,248,.18);position:relative}
+.glass{background:rgba(255,255,255,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+
+/* hero */
+.hero{min-height:calc(100vh - 66px);display:flex;align-items:center;padding-top:40px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero .btns{justify-content:center}.hero .lead{margin-inline:auto}}
+.hero h1{font-size:clamp(2.4rem,6.2vw,4.4rem);letter-spacing:-.01em}
+.verse{margin:22px 0;padding:18px 22px;border-left:4px solid var(--mint);background:rgba(255,255,255,.75);border-radius:0 16px 16px 0;font-family:var(--ffd);font-size:1.12rem;color:var(--ink2);text-align:left}
+.verse a{font-family:var(--ff);font-size:.85rem;font-weight:800;text-decoration:none;color:var(--emerald)}
+.hero-orb{position:relative;aspect-ratio:1;max-width:440px;margin:auto;width:100%}
+.hero-orb .ring{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(56,189,248,.35);transform:scale(calc(1 + var(--lvl)*.12));transition:transform .08s}
+.hero-orb .ring:nth-child(2){inset:9%;border-color:rgba(52,211,153,.45);transform:scale(calc(1 + var(--lvl)*.2));animation:spin 40s linear infinite;border-style:dashed}
+.hero-orb .ring:nth-child(3){inset:18%;border-color:rgba(14,165,233,.5);transform:scale(calc(1 + var(--lvl)*.28))}
+.hero-orb img{position:absolute;inset:24%;width:52%;height:52%;border-radius:50%;object-fit:cover;background:#fff;box-shadow:0 0 calc(30px + var(--lvl)*80px) rgba(56,189,248,calc(.45 + var(--lvl)*.5)),0 0 0 8px #fff;animation:float 7s ease-in-out infinite}
+@keyframes spin{to{rotate:360deg}}
+@keyframes float{50%{translate:0 -10px}}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+@media(max-width:880px){.hero-tags{justify-content:center}}
+.tag{font-size:.82rem;font-weight:800;padding:6px 12px;border-radius:99px;background:#fff;color:var(--sky3);border:1px solid rgba(14,165,233,.25)}
+.tag.g{color:var(--emerald);border-color:rgba(16,185,129,.3)}
+
+/* asistente */
+.steps{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
+.steps span{flex:1;min-width:110px;text-align:center;font-weight:800;font-size:.85rem;padding:10px;border-radius:14px;background:var(--skyL);color:var(--muted);transition:.3s}
+.steps span.on{background:var(--grad);color:#fff;box-shadow:0 6px 16px -6px rgba(14,165,233,.7)}
+.steps span.done{background:var(--greenL);color:var(--emerald)}
+.pane{display:none;animation:fade .5s ease}
+.pane.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0 20px}
+.choice{cursor:pointer;border:2px solid rgba(56,189,248,.25);border-radius:18px;padding:16px;background:#fff;text-align:left;font:inherit;color:inherit;transition:.2s}
+.choice:hover{border-color:var(--sky)}
+.choice.on{border-color:var(--mint);background:linear-gradient(135deg,#f0fdf4,#ecfeff);box-shadow:0 6px 16px -8px rgba(16,185,129,.6)}
+.choice b{display:block;font-size:1.02rem}
+.choice small{color:var(--muted)}
+.choice .ico{font-size:1.6rem}
+label.lbl{display:block;font-weight:800;margin:10px 0 6px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--sky) 0%,var(--mint) var(--p,50%),#dbeafe var(--p,50%));outline:none;margin:8px 0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--sky2);box-shadow:0 2px 8px rgba(14,165,233,.5);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid var(--sky2);cursor:pointer}
+select,input[type=text],textarea{width:100%;font:inherit;padding:12px 14px;border-radius:14px;border:2px solid rgba(56,189,248,.3);background:#fff;color:var(--ink);outline:none;transition:.2s}
+select:focus,input[type=text]:focus,textarea:focus{border-color:var(--mint);box-shadow:0 0 0 4px rgba(52,211,153,.18)}
+.scale{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted);font-weight:700}
+.prep-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+.prep-box div{background:var(--grad2);border-radius:16px;padding:14px;text-align:center;border:1px solid rgba(56,189,248,.2)}
+.prep-box b{display:block;font-size:1.5rem;font-family:var(--ffd)}
+.note{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;border-radius:14px;padding:12px 14px;font-size:.93rem;margin:12px 0}
+.note.sky{background:#f0f9ff;border-color:#bae6fd;color:#075985}
+
+/* respiración */
+.breath{display:grid;place-items:center;margin:20px 0}
+.bcircle{width:min(260px,62vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;color:#fff;font-weight:800;font-size:1.3rem;background:radial-gradient(circle at 35% 30%,#a5f3fc,#38bdf8 45%,#10b981);box-shadow:0 0 0 14px rgba(56,189,248,.12),0 0 0 30px rgba(52,211,153,.08),0 20px 50px -10px rgba(14,165,233,.6);transform:scale(.62);transition:transform 4s cubic-bezier(.45,.05,.55,.95),filter 1s}
+.bcircle.in{transform:scale(1)}
+.bcircle.out{transform:scale(.62);transition-duration:6s}
+.bcircle small{display:block;font-size:2.2rem;font-family:var(--ffd)}
+.mountains3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0}
+.mountains3 div{border-radius:16px;padding:14px;background:#fff;border:1px solid rgba(16,185,129,.25)}
+.mountains3 b{color:var(--emerald)}
+.log{margin-top:14px;display:grid;gap:8px}
+.log div{background:var(--skyL);border-radius:12px;padding:10px 12px;font-size:.9rem}
+
+/* historia */
+.story-media{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:#000}
+.story-media video{width:100%;aspect-ratio:9/16;max-height:640px;object-fit:contain;background:#0b3553}
+.timeline{border-left:3px solid var(--mint);padding-left:18px;margin:16px 0}
+.timeline p{position:relative}
+.timeline p::before{content:"";position:absolute;left:-26px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--sky);box-shadow:0 0 0 4px #e0f4ff}
+
+/* estudio */
+.studio{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:26px;align-items:start}
+@media(max-width:900px){.studio{grid-template-columns:1fr}}
+.stage{position:sticky;top:84px}
+@media(max-width:900px){.stage{position:relative;top:0}}
+.stage canvas{width:100%;aspect-ratio:9/16;border-radius:24px;box-shadow:var(--shadow);background:#e0f4ff;display:block}
+.stage .rec-badge{position:absolute;top:14px;left:14px;background:#f43f5e;color:#fff;font-weight:800;font-size:.8rem;padding:5px 10px;border-radius:99px;display:none;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.5}}
+.camps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 18px}
+@media(max-width:520px){.camps{grid-template-columns:repeat(2,1fr)}}
+.camp{cursor:pointer;border:2px solid transparent;border-radius:16px;padding:12px;background:#fff;text-align:left;font:inherit;color:inherit;box-shadow:0 3px 12px -6px rgba(14,165,233,.35);transition:.2s;position:relative;overflow:hidden}
+.camp:hover{transform:translateY(-2px)}
+.camp b{font-family:var(--ffd);font-size:1.35rem;display:block;color:var(--sky3)}
+.camp small{font-size:.75rem;color:var(--muted);font-weight:700;display:block}
+.camp .mt{font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.camp[data-m="Reconocer"] .mt{color:var(--sky2)}
+.camp[data-m="Resignificar"] .mt{color:#06b6d4}
+.camp[data-m="Proyectar"] .mt{color:var(--emerald)}
+.camp.on{border-color:var(--mint);background:linear-gradient(135deg,#ecfeff,#f0fdf4)}
+.camp.on::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:var(--grad);transform:scaleX(calc(.25 + var(--lvl)*1.2));transform-origin:left}
+.field{margin-bottom:16px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{flex:1;min-width:80px;font:700 .88rem var(--ff);padding:10px 8px;border-radius:12px;border:2px solid rgba(56,189,248,.25);background:#fff;color:var(--ink2);cursor:pointer;transition:.2s}
+.seg button.on{background:var(--grad);border-color:transparent;color:#fff}
+.layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:4px 16px}
+.layers label{font-weight:700;font-size:.88rem;display:flex;justify-content:space-between}
+.camp-info{background:var(--grad2);border-radius:18px;padding:16px;border:1px solid rgba(56,189,248,.25);margin-bottom:16px}
+.camp-info h3{margin:0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:#0b3553;color:#fff;padding:12px 20px;border-radius:99px;font-weight:700;z-index:99;transition:transform .35s;box-shadow:var(--shadow);max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+.progress{height:6px;border-radius:99px;background:#dbeafe;overflow:hidden;margin-top:8px;display:none}
+.progress i{display:block;height:100%;width:0;background:var(--grad);transition:width .2s}
+
+/* naturaleza e instrumentos */
+.sound-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;margin:18px 0}
+.snd{cursor:pointer;border:0;font:inherit;color:inherit;border-radius:20px;padding:18px 14px;background:#fff;box-shadow:0 4px 16px -8px rgba(14,165,233,.45);text-align:center;transition:.25s;position:relative;overflow:hidden}
+.snd .em{font-size:2.3rem;display:block;transition:transform .08s;filter:drop-shadow(0 4px 8px rgba(14,165,233,.25))}
+.snd b{display:block;margin-top:6px}
+.snd small{color:var(--muted);font-size:.78rem}
+.snd::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,rgba(56,189,248,.35),rgba(52,211,153,.2) 50%,transparent 70%);opacity:0;transition:opacity .3s}
+.snd.on{background:linear-gradient(160deg,#e0f7ff,#ecfdf5);box-shadow:0 0 0 3px var(--mint),0 10px 24px -10px rgba(16,185,129,.7)}
+.snd.on::before{opacity:calc(.35 + var(--lvl)*1.3)}
+.snd.on .em{transform:scale(calc(1 + var(--lvl)*.45)) rotate(calc(var(--lvl)*8deg))}
+.snd .eq{display:flex;gap:3px;justify-content:center;height:16px;align-items:flex-end;margin-top:8px;opacity:0;transition:.3s}
+.snd.on .eq{opacity:1}
+.snd .eq i{width:4px;border-radius:2px;background:var(--grad);height:30%;animation:eq 1s ease-in-out infinite}
+.snd .eq i:nth-child(2){animation-delay:.2s}.snd .eq i:nth-child(3){animation-delay:.45s}.snd .eq i:nth-child(4){animation-delay:.1s}
+@keyframes eq{50%{height:100%}}
+.ctrlbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:rgba(255,255,255,.85);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow)}
+.ctrlbar .vol{flex:1;min-width:180px}
+.ctrlbar select{width:auto}
+.timer-left{font-weight:800;color:var(--emerald);font-variant-numeric:tabular-nums}
+
+/* canciones */
+.song{display:flex;flex-direction:column;gap:10px}
+.song .cover{aspect-ratio:16/9;border-radius:16px;background:var(--grad);display:grid;place-items:center;font-size:2.6rem;color:#fff;position:relative;overflow:hidden}
+.song .cover::after{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(255,255,255,.35),transparent 40%);animation:spin 8s linear infinite}
+
+/* ciencia */
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);font-size:.94rem}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid #e0f2fe;vertical-align:top}
+th{background:var(--grad);color:#fff;font-weight:800}
+tr:last-child td{border-bottom:0}
+td b{color:var(--sky3);font-family:var(--ffd);font-size:1.1rem}
+.tbl-wrap{overflow-x:auto;border-radius:18px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:20px 0}
+.fact{background:#fff;border-radius:18px;padding:18px;border-top:4px solid var(--sky)}
+.fact:nth-child(2n){border-top-color:var(--mint)}
+.sources a{display:block;margin:6px 0;word-break:break-word}
+
+/* equipo */
+.team-photo{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.team-photo img{width:100%;height:100%;object-fit:cover;max-height:520px}
+.person{display:flex;gap:14px;align-items:flex-start;margin:14px 0}
+.person .av{flex:none;width:50px;height:50px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:800;font-family:var(--ffd);font-size:1.2rem}
+
+/* radio */
+.radio-card{background:linear-gradient(135deg,#0ea5e9,#06b6d4 45%,#10b981);color:#fff;border:0}
+.radio-card h3,.radio-card p{color:#fff}
+.radio-card .btn{background:#fff;color:var(--sky3)}
+.radio-card .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.wave-bars{display:flex;gap:4px;height:40px;align-items:flex-end;margin:12px 0}
+.wave-bars i{flex:1;background:rgba(255,255,255,.85);border-radius:3px;height:20%;transition:height .25s}
+.radio-card.playing .wave-bars i{animation:eq 1.1s ease-in-out infinite}
+.radio-card.playing .wave-bars i:nth-child(odd){animation-duration:.8s}
+.radio-card.playing .wave-bars i:nth-child(3n){animation-delay:.3s}
+.zeno{border:0;width:100%;height:280px;border-radius:16px;background:#fff;margin-top:12px;display:none}
+.contact-list{list-style:none;padding:0;margin:0 0 16px}
+.contact-list li{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;border-bottom:1px dashed #bae6fd}
+.contact-list li b{min-width:90px}
+
+/* solidaridad */
+.soli{background:var(--grad2);border:2px solid rgba(52,211,153,.35)}
+
+/* footer */
+footer{position:relative;z-index:1;background:#0b3553;color:#d7eefc;padding:56px 0 30px;margin-top:40px}
+footer a{color:#7dd3fc;text-decoration:none}
+footer a:hover{color:#86efac}
+footer h3{color:#fff;font-size:1.05rem}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+.flinks{list-style:none;padding:0;margin:0;columns:2}
+.flinks li{margin:4px 0}
+.copy{border-top:1px solid rgba(125,211,252,.2);margin-top:30px;padding-top:20px;font-size:.85rem;text-align:center;color:#9cc7e3}
+
+/* mini reproductor flotante */
+.mini{position:fixed;right:16px;bottom:16px;z-index:60;display:none;align-items:center;gap:10px;background:rgba(255,255,255,.95);border-radius:99px;padding:8px 8px 8px 16px;box-shadow:var(--shadow);border:1px solid rgba(56,189,248,.3);font-weight:800;font-size:.85rem}
+.mini.show{display:flex}
+.mini canvas{width:70px;height:28px}
+.mini button{border:0;background:var(--grad);color:#fff;width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1rem}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<canvas id="bgfx" aria-hidden="true"></canvas>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Principal">
+    <a class="brand" href="#inicio"><img src="https://alpinista-emocional-fm.tremoniaco.workers.dev/logo.png" alt="Logo Alpinista Emocional FM" width="42" height="42"><span>Alpinista Emocional FM<small>LAS TRES MONTAÑAS</small></span></a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false" id="burger"><i></i><i></i><i></i></button>
+    <ul id="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#estudio">Estudio</a></li>
+      <li><a href="#naturaleza">Naturaleza</a></li>
+      <li><a href="#instrumentos">Instrumentos</a></li>
+      <li><a href="#canciones">Canciones</a></li>
+      <li><a href="#ciencia">Ciencia</a></li>
+      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#contacto">Radio</a></li>
+      <li><a href="#solidaridad">Solidaridad</a></li>
+    </ul>
+    <a class="live-dot" href="#contacto"><b></b>RADIO 24 H</a>
+  </nav>
+</header>
+
+<main>
+<!-- ============ INICIO ============ -->
+<section id="inicio" class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Gratitud por la vida</span>
+      <h1>Alpinista <span class="grad-text">Emocional</span> FM</h1>
+      <p class="lead">Frecuencias de las Tres Montañas: un estudio de frecuencias, sonidos de la naturaleza e instrumentos de sanación, radio en vivo las 24 horas, video para TikTok y descarga en WAV. Gratis, desde cualquier lugar del mundo.</p>
+      <blockquote class="verse">“No moriré, sino que viviré para contar lo que hizo el Señor.”<br>
+        <a href="https://www.bible.com/es/bible/127/PSA.118.17.NTV" target="_blank" rel="noopener">Salmo 118:17 (NTV) ↗</a></blockquote>
+      <p class="muted">Doy gracias a Dios por la vida y por la oportunidad de compartir mi historia. Este espacio nace de esa gratitud: un lugar para detenerse, respirar y seguir subiendo, paso a paso.</p>
+      <div class="hero-tags">
+        <span class="tag">🎧 Estudio de frecuencias</span><span class="tag g">🌿 Naturaleza</span><span class="tag">🔔 Instrumentos</span><span class="tag g">📻 Radio 24 h</span><span class="tag">🎬 Video TikTok</span>
+      </div>
+      <div class="btns">
+        <a class="btn" href="#bienvenida">Comenzar mi ascenso</a>
+        <a class="btn ghost" href="#estudio">Ir directo al estudio</a>
+      </div>
+    </div>
+    <div class="hero-orb reveal" aria-hidden="true">
+      <div class="ring"></div><div class="ring"></div><div class="ring"></div>
+      <img src="https://alpinista-emocional-fm.tremoniaco.workers.dev/logo.png" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- ============ BIENVENIDA / ASISTENTE ============ -->
+<section id="bienvenida">
+  <div class="wrap">
+    <div class="card glass reveal">
+      <span class="eyebrow">Bienvenida</span>
+      <h2>Antes de subir, <span class="grad-text">llega</span></h2>
+      <div class="steps" id="steps"><span class="on">1 · Llegar</span><span>2 · Preparar</span><span>3 · Respirar</span><span>4 · Integrar</span></div>
+
+      <div class="pane on" data-pane="1">
+        <p class="lead">Baja el ritmo un momento y observa cómo llegas. No hay respuestas correctas.</p>
+        <p class="note sky"><em>“Educar las emociones es aprender a recorrer la vida con mayor conciencia, fortaleza y sentido.”</em></p>
+        <h3>¿Cómo llegas hoy?</h3>
+        <div class="choices" id="moods">
+          <button class="choice on" data-mood="ansiedad"><span class="ico">🌧️</span><b>Con ansiedad</b><small>Quiero calmar la mente</small></button>
+          <button class="choice" data-mood="estres"><span class="ico">🌊</span><b>Con estrés o cansancio</b><small>Quiero soltar la tensión</small></button>
+          <button class="choice" data-mood="bienestar"><span class="ico">🌤️</span><b>Con ganas de sentirme bien</b><small>Quiero cultivar bienestar</small></button>
+        </div>
+        <label class="lbl" for="intensity">Intensidad emocional: <span id="intVal">3</span> / 5</label>
+        <input type="range" id="intensity" min="1" max="5" value="3">
+        <div class="scale"><span>1 · muy suave</span><span>5 · muy fuerte</span></div>
+        <div class="btns" style="margin-top:20px">
+          <button class="btn" data-go="2">Continuar</button>
+          <a class="btn ghost" href="#estudio">Ir directo al estudio</a>
+        </div>
+      </div>
+
+      <div class="pane" data-pane="2">
+        <h3>Tu sesión sugerida</h3>
+        <div class="prep-box">
+          <div><span class="muted small">Frecuencia</span><b id="pFreq">396 Hz</b></div>
+          <div><span class="muted small">Fondo</span><b id="pBg">Lluvia</b></div>
+          <div><span class="muted small">Pulso binaural</span><b id="pBeat">10 Hz</b></div>
+        </div>
+        <p class="note">🎧 Usa audífonos: el pulso binaural necesita un sonido distinto en cada oído. Mantén un volumen moderado.</p>
+        <div class="btns">
+          <button class="btn" id="prepBreath">Preparar y respirar</button>
+          <button class="btn ghost" id="prepSkip">Saltar al estudio</button>
+        </div>
+      </div>
+
+      <div class="pane" data-pane="3">
+        <h3>Respiración guiada</h3>
+        <p>Cinco ciclos: inhala durante 4 segundos y exhala durante 6. La exhalación más larga le comunica al cuerpo que puede aflojarse.</p>
+        <div class="breath"><div class="bcircle" id="bcircle"><div><span id="bText">Listo</span><small id="bCount">·</small></div></div></div>
+        <p style="text-align:center;font-weight:800" id="bCycle">Ciclo 0 de 5</p>
+        <div class="btns" style="justify-content:center">
+          <button class="btn" id="bStart">Empezar a respirar</button>
+          <button class="btn ghost" id="bSkip">Saltar</button>
+        </div>
+      </div>
+
+      <div class="pane" data-pane="4">
+        <h3>Integración · Método Tremont</h3>
+        <p>Cierra la sesión recorriendo las tres montañas:</p>
+        <div class="mountains3">
+          <div><b>⛰️ Reconocer</b><br><span class="small">¿Qué sentí al llegar? Lo miro sin culpas.</span></div>
+          <div><b>🏔️ Resignificar</b><br><span class="small">¿Qué nuevo sentido puedo darle, sin negar la dificultad?</span></div>
+          <div><b>🗻 Proyectar</b><br><span class="small">¿Cuál es un paso posible, con esperanza?</span></div>
+        </div>
+        <div class="row2">
+          <div><label class="lbl" for="before">Antes: <span id="beforeV">3</span>/5</label><input type="range" id="before" min="1" max="5" value="3"></div>
+          <div><label class="lbl" for="after">Después: <span id="afterV">2</span>/5</label><input type="range" id="after" min="1" max="5" value="2"></div>
+        </div>
+        <label class="lbl" for="phraseOwn">Mi frase (opcional)</label>
+        <input type="text" id="phraseOwn" maxlength="140" placeholder="Hoy elijo dar un paso a la vez…">
+        <div class="btns" style="margin-top:16px">
+          <button class="btn green" id="saveLog">Guardar registro</button>
+          <a class="btn ghost" href="#estudio">Volver al estudio</a>
+        </div>
+        <div class="log" id="logList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HISTORIA ============ -->
+<section id="historia">
+  <div class="wrap grid g2" style="align-items:center">
+    <div class="reveal">
+      <span class="eyebrow">Mi historia</span>
+      <h2>Volver a <span class="grad-text">subir</span></h2>
+      <div class="timeline">
+        <p>El <b>1 de noviembre de 2021</b>, en Medellín, sufrí un accidente cerebrovascular y permanecí <b>19 días en coma</b>.</p>
+        <p>Vino después un largo proceso de reconstrucción: hubo ansiedad, desánimo y, poco a poco, la serenidad volvió. Agradezco a Dios, a mi familia y a todas las personas que me acompañaron.</p>
+        <p>En los sonidos, la música y las frecuencias encontré un apoyo para mi bienestar emocional. Por eso hoy lo comparto.</p>
+      </div>
+      <div class="mountains3">
+        <div><b>Reconocer</b><br><span class="small">Mirar lo vivido sin culpas.</span></div>
+        <div><b>Resignificar</b><br><span class="small">Dar un nuevo sentido sin negar la dificultad.</span></div>
+        <div><b>Proyectar</b><br><span class="small">Elegir un paso posible con esperanza.</span></div>
+      </div>
+      <p class="note sky small">Esta plataforma no promete curaciones ni sustituye el tratamiento médico o psicológico. El acompañamiento sonoro no es evidencia de que una frecuencia trate la depresión, la ansiedad o las secuelas de un ACV.</p>
+      <p class="small muted">Base pedagógica: Dra. Nelly Hodelín Amable y Dr. Lenin Tremont Franco (capítulos 5 y 6 de su obra en preparación).</p>
+    </div>
+    <div class="reveal">
+      <div class="story-media">
+        <video controls playsinline muted preload="metadata" poster="https://alpinista-emocional-fm.tremoniaco.workers.dev/logo.png">
+          <source src="https://alpinista-emocional-fm.tremoniaco.workers.dev/testimonio.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+      <p class="small muted" style="text-align:center;margin-top:8px">Video testimonial · El sonido se activa voluntariamente desde el reproductor.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESTUDIO ============ -->
+<section id="estudio">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;margin-bottom:30px">
+      <span class="eyebrow">Estudio de frecuencias</span>
+      <h2>Ascenso sonoro · <span class="grad-text">Nueve campamentos</span></h2>
+      <p class="lead" style="margin-inline:auto">Elige tu campamento, mezcla tu fondo y tus capas, y escucha cómo la imagen respira con el sonido. Graba un video vertical para TikTok o descarga tu audio en WAV.</p>
+    </div>
+    <div class="studio">
+      <div class="stage">
+        <canvas id="stage" width="720" height="1280" aria-label="Visualización del sonido"></canvas>
+        <span class="rec-badge" id="recBadge">● GRABANDO</span>
+        <div class="btns" style="margin-top:14px;justify-content:center">
+          <button class="btn" id="playStudio">▶ Escuchar campamento</button>
+          <button class="btn ghost" id="animMsg">✨ Animar el mensaje</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="camp-info">
+          <span class="eyebrow" id="ciMount">Primera montaña · Reconocer</span>
+          <h3 id="ciTitle">Campamento 1 · 174 Hz</h3>
+          <p id="ciDesc" style="margin:0">Todo ascenso comienza por reconocer dónde estamos.</p>
+        </div>
+        <div class="camps" id="camps"></div>
+
+        <div class="row2">
+          <div class="field"><label class="lbl" for="goal">Objetivo</label>
+            <select id="goal">
+              <option value="">— Libre —</option>
+              <option value="ansiedad">Calmar la ansiedad · 396 Hz + lluvia</option>
+              <option value="estres">Soltar el estrés · 174 Hz + océano</option>
+              <option value="bienestar">Generar bienestar · 528 Hz + viento</option>
+            </select></div>
+          <div class="field"><label class="lbl" for="toneVol">Volumen de la frecuencia: <span>60</span></label><input type="range" id="toneVol" min="0" max="100" value="60"></div>
+        </div>
+
+        <div class="field"><label class="lbl">Pulso binaural</label>
+          <div class="seg" id="beatSeg">
+            <button data-v="3">Sueño 3 Hz</button><button data-v="6">Meditación 6 Hz</button><button data-v="10" class="on">Relajación 10 Hz *</button><button data-v="0">Sin pulso</button>
+          </div></div>
+
+        <div class="field"><label class="lbl">Fondo</label>
+          <div class="seg" id="bgSeg">
+            <button data-v="ocean">🌊 Océano</button><button data-v="rain" class="on">🌧️ Lluvia</button><button data-v="wind">🍃 Viento</button><button data-v="none">Sin fondo</button>
+          </div></div>
+
+        <div class="row2">
+          <div class="field"><label class="lbl" for="bowlType">Cuencos</label>
+            <select id="bowlType"><option value="quartz">Cuenco de cuarzo</option><option value="tibetan">Cuenco tibetano</option><option value="off">Sin cuencos</option></select></div>
+          <div class="field"><label class="lbl" for="bowlVol">Volumen de cuencos: <span>50</span></label><input type="range" id="bowlVol" min="0" max="100" value="50"></div>
+        </div>
+
+        <div class="field"><label class="lbl">Mezcla por capas</label>
+          <div class="layers">
+            <div><label for="lPad">Colchón <span>55</span></label><input type="range" id="lPad" min="0" max="100" value="55"></div>
+            <div><label for="lAmb">Ambiente <span>45</span></label><input type="range" id="lAmb" min="0" max="100" value="45"></div>
+            <div><label for="lBells">Campanas <span>40</span></label><input type="range" id="lBells" min="0" max="100" value="40"></div>
+            <div><label for="lShine">Brillo <span>40</span></label><input type="range" id="lShine" min="0" max="100" value="40"></div>
+            <div><label for="lEcho">Eco <span>55</span></label><input type="range" id="lEcho" min="0" max="100" value="55"></div>
+          </div></div>
+
+        <div class="row2">
+          <div class="field"><label class="lbl" for="phrase">Frase en pantalla</label>
+            <input type="text" id="phrase" maxlength="120" value="Un paso a la vez, sigo subiendo."></div>
+          <div class="field"><label class="lbl" for="mark">Marca en pantalla</label>
+            <input type="text" id="mark" maxlength="40" value="@alpinistaemocional"></div>
+        </div>
+
+        <div class="row2">
+          <div class="field"><label class="lbl" for="recDur">Duración de grabación</label>
+            <select id="recDur"><option value="30">30 s</option><option value="60" selected>1 min</option><option value="180">3 min</option><option value="300">5 min</option><option value="600">10 min</option></select></div>
+          <div class="field"><label class="lbl" for="wavDur">Descarga WAV</label>
+            <select id="wavDur"><option value="30">30 s</option><option value="60" selected>1 min</option><option value="180">3 min</option><option value="300">5 min</option></select></div>
+        </div>
+
+        <div class="btns">
+          <button class="btn rec" id="recVideo">🎬 Grabar video TikTok</button>
+          <button class="btn dark" id="recAudio">🎙️ Grabar solo audio</button>
+          <button class="btn green" id="dlWav">⬇ Descargar audio (WAV)</button>
+        </div>
+        <div class="progress" id="prog"><i></i></div>
+        <div class="btns" style="margin-top:12px">
+          <button class="btn ghost sm" id="copyTxt">📋 Copiar texto</button>
+          <button class="btn ghost sm" id="share">🔗 Compartir</button>
+          <button class="btn ghost sm" id="stopAll">■ Detener</button>
+        </div>
+        <p class="small muted" style="margin-top:12px">* Recomendado. El audio y el video se generan en tu navegador; nada se sube a ningún servidor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NATURALEZA ============ -->
+<section id="naturaleza">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Sonidos de la naturaleza</span>
+      <h2>Respira con la <span class="grad-text">montaña</span></h2>
+      <p class="lead">Ambientes sintetizados en tiempo real. Toca uno para escucharlo; puedes combinar varios.</p>
+    </div>
+    <div class="sound-grid" id="natGrid"></div>
+    <div class="ctrlbar">
+      <div class="vol"><label class="lbl" for="natVol" style="margin:0">Volumen: <span>70</span></label><input type="range" id="natVol" min="0" max="100" value="70"></div>
+      <label class="lbl" for="natTimer" style="margin:0">Apagar en</label>
+      <select id="natTimer"><option value="0">Sin límite</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select>
+      <span class="timer-left" id="natLeft"></span>
+      <button class="btn green sm" id="natWav">⬇ WAV 1 min</button>
+      <button class="btn ghost sm" id="natStop">■ Detener</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTRUMENTOS ============ -->
+<section id="instrumentos">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Instrumentos de sanación</span>
+      <h2>Resonancias para <span class="grad-text">el alma</span></h2>
+      <p class="lead">Interpretaciones electrónicas generadas en tu navegador. Cada pieza es distinta en cada escucha.</p>
+    </div>
+    <div class="sound-grid" id="insGrid"></div>
+    <div class="ctrlbar">
+      <div class="vol"><label class="lbl" for="insVol" style="margin:0">Volumen: <span>70</span></label><input type="range" id="insVol" min="0" max="100" value="70"></div>
+      <label class="lbl" for="insTimer" style="margin:0">Apagar en</label>
+      <select id="insTimer"><option value="0">Sin límite</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select>
+      <span class="timer-left" id="insLeft"></span>
+      <button class="btn green sm" id="insWav">⬇ WAV 1 min</button>
+      <button class="btn ghost sm" id="insStop">■ Detener</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CANCIONES ============ -->
+<section id="canciones">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Canciones</span>
+      <h2>Música para el <span class="grad-text">camino</span></h2>
+      <p class="lead">Abre cada canción en YouTube o Spotify.</p>
+    </div>
+    <div class="grid g3" id="songGrid"></div>
+  </div>
+</section>
+
+<!-- ============ CIENCIA ============ -->
+<section id="ciencia">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Qué dice la ciencia</span>
+      <h2>Con <span class="grad-text">honestidad</span></h2>
+      <p class="lead">Las llamadas “frecuencias solfeggio” no vienen de hercios: el solfeo medieval de Guido de Arezzo usaba sílabas. El conjunto moderno lo popularizaron Joseph Puleo y Leonard Horowitz.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><h3>Seis más tres</h3><p class="small">El núcleo original son seis tonos (396 a 852 Hz). Los de 174, 285 y 963 Hz se añadieron después.</p></div>
+      <div class="fact"><h3>432 Hz</h3><p class="small">Afinar en 432 Hz solo cambia la nota de referencia (La), no todas las notas.</p></div>
+      <div class="fact"><h3>Sin evidencia clínica</h3><p class="small">No hay evidencia fiable de que 528 Hz repare el ADN ni de que 285 Hz restaure tejidos.</p></div>
+      <div class="fact"><h3>Pulsos binaurales</h3><p class="small">Requieren portadoras por debajo de unos 1000 Hz y diferencias menores de unos 30 Hz. Una revisión de 2023 sobre EEG halló resultados inconsistentes (5 a favor, 8 en contra, 1 mixto); un metaanálisis de 22 estudios reportó efectos favorables sobre la ansiedad.</p></div>
+    </div>
+    <p class="note"><b>Lo mejor documentado:</b> escuchar sonido tranquilo mientras se respira despacio favorece la relajación.</p>
+    <div class="tbl-wrap reveal">
+      <table>
+        <thead><tr><th>Tono</th><th>Origen</th><th>Se le atribuye (creencia, no beneficio clínico demostrado)</th></tr></thead>
+        <tbody id="toneTable"></tbody>
+      </table>
+    </div>
+    <div class="card sources" style="margin-top:20px">
+      <h3>Fuentes</h3>
+      <a href="https://science.howstuffworks.com/science-vs-myth/unexplained-phenomena/solfeggio-frequencies.htm" target="_blank" rel="noopener">HowStuffWorks · Solfeggio frequencies ↗</a>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548/" target="_blank" rel="noopener">PMC · Revisión sobre pulsos binaurales y EEG (2023) ↗</a>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/30073406/" target="_blank" rel="noopener">PubMed · Metaanálisis de pulsos binaurales ↗</a>
+      <a href="https://openpublichealthjournal.com/VOLUME/17/ELOCATOR/e18749445332258/FULLTEXT/" target="_blank" rel="noopener">The Open Public Health Journal · Artículo completo ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUIPO ============ -->
+<section id="equipo">
+  <div class="wrap grid g2" style="align-items:center">
+    <div class="team-photo reveal"><img src="https://alpinista-emocional-fm.tremoniaco.workers.dev/equipo.jpg" alt="Directores del proyecto Alpinista Emocional" loading="lazy" onerror="this.parentNode.style.display='none'"></div>
+    <div class="reveal">
+      <span class="eyebrow">Quiénes somos</span>
+      <h2>Directores del <span class="grad-text">proyecto</span></h2>
+      <div class="person"><div class="av">N</div><div><b>Dra. Nelly Hodelín Amable</b><br><span class="small muted">Especialista en conducta, gestión de emociones y educación emocional.</span></div></div>
+      <div class="person"><div class="av">L</div><div><b>Dr. Lenin Tremont Franco</b><br><span class="small muted">Especialista en gestión de emociones, educación emocional y periodismo.</span></div></div>
+      <p>Vinculados a la Clínica de Emociones y a la Granja Eco-socioeducativa Las Tres Montañas. Nuestro método se organiza en tres montañas: <b>Reconocer</b> la experiencia emocional, <b>Resignificar</b> su sentido y <b>Proyectar</b> lo aprendido en decisiones y vínculos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RADIO Y CONTACTO ============ -->
+<section id="contacto">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;margin-bottom:26px">
+      <span class="eyebrow">Radio, contacto y redes</span>
+      <h2>Te acompañamos <span class="grad-text">en vivo</span></h2>
+    </div>
+    <div class="grid g2">
+      <div class="card radio-card reveal" id="radioCard">
+        <h3>📻 Radio en vivo</h3>
+        <p>Charlas y ejercicios de respiración, relajación y meditación.</p>
+        <div class="btns"><a class="btn" href="https://www.alpinistasemocionales.com/radio.php" target="_blank" rel="noopener">Escuchar en vivo ↗</a></div>
+        <hr style="border:0;border-top:1px solid rgba(255,255,255,.35);margin:20px 0">
+        <h3>🌍 Radio 24 horas</h3>
+        <p>Música de estas frecuencias, todo el día, en Zeno.FM.</p>
+        <div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="btns">
+          <button class="btn" id="radioPlay">▶ Reproducir radio</button>
+          <a class="btn ghost" href="https://zeno.fm/radio/alpinista-emocional-fm/" target="_blank" rel="noopener">Abrir en Zeno.FM ↗</a>
+        </div>
+        <div id="radioVolWrap" style="display:none;margin-top:12px"><label class="lbl" for="radioVol" style="color:#fff">Volumen: <span>80</span></label><input type="range" id="radioVol" min="0" max="100" value="80"></div>
+        <iframe class="zeno" id="zeno" title="Reproductor de Alpinista Emocional FM" allow="autoplay" loading="lazy"></iframe>
+      </div>
+      <div class="card reveal">
+        <h3>Contacto</h3>
+        <ul class="contact-list">
+          <li><b>WhatsApp</b><span>+593 99 541 2232</span><button class="btn ghost sm" data-copy="+593995412232">Copiar número</button></li>
+          <li><b>Correo</b><a href="mailto:alpinistaemocional@gmail.com">alpinistaemocional@gmail.com</a><button class="btn ghost sm" data-copy="alpinistaemocional@gmail.com">Copiar correo</button></li>
+          <li><b>TikTok</b><a href="https://www.tiktok.com/@alpinistaemocional" target="_blank" rel="noopener">@alpinistaemocional</a></li>
+          <li><b>Sitio web</b><a href="https://www.alpinistasemocionales.com" target="_blank" rel="noopener">alpinistasemocionales.com</a></li>
+        </ul>
+        <div class="btns">
+          <a class="btn wa" href="https://wa.me/593995412232" target="_blank" rel="noopener">💬 Escribir por WhatsApp</a>
+          <a class="btn dark" href="https://www.tiktok.com/@alpinistaemocional" target="_blank" rel="noopener">🎵 Seguir en TikTok</a>
+          <a class="btn ghost" href="https://www.alpinistasemocionales.com" target="_blank" rel="noopener">🌐 Sitio web</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOLIDARIDAD ============ -->
+<section id="solidaridad">
+  <div class="wrap">
+    <div class="card soli reveal" style="text-align:center">
+      <span class="eyebrow">Solidaridad</span>
+      <h2>Acceso <span class="grad-text">gratuito</span> para todos</h2>
+      <p class="lead" style="margin-inline:auto">Todos los recursos son gratuitos, para cualquier persona y en cualquier lugar del mundo. No exigimos pagos, suscripciones ni donaciones obligatorias.</p>
+      <blockquote class="verse" style="max-width:640px;margin-inline:auto">“¡Den tan gratuitamente como han recibido!”<br>
+        <a href="https://www.bible.com/es/bible/127/MAT.10.8.NTV" target="_blank" rel="noopener">Mateo 10:8 (NTV) ↗</a> · <a href="https://www.bible.com/es/bible/127/2CO.1.4.NTV" target="_blank" rel="noopener">2 Corintios 1:4 (NTV) ↗</a></blockquote>
+      <p>Si deseas colaborar, puedes hacerlo de forma voluntaria. Los datos para aportes se comparten solo por contacto directo.</p>
+      <div class="btns" style="justify-content:center">
+        <a class="btn wa" id="waHelp" target="_blank" rel="noopener">💬 Conversar por WhatsApp</a>
+        <a class="btn green" id="waSupport" target="_blank" rel="noopener">💚 Quiero apoyar voluntariamente</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div>
+      <a class="brand" href="#inicio" style="color:#fff"><img src="https://alpinista-emocional-fm.tremoniaco.workers.dev/logo.png" alt="" width="42" height="42"><span>Alpinista Emocional FM</span></a>
+      <p class="small" style="margin-top:12px">Frecuencias de las Tres Montañas · Reconocer, Resignificar, Proyectar.</p>
+    </div>
+    <div>
+      <h3>Enlaces rápidos</h3>
+      <ul class="flinks">
+        <li><a href="#inicio">Inicio</a></li><li><a href="#historia">Historia</a></li><li><a href="#estudio">Estudio</a></li><li><a href="#naturaleza">Naturaleza</a></li><li><a href="#instrumentos">Instrumentos</a></li><li><a href="#canciones">Canciones</a></li><li><a href="#ciencia">Ciencia</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#contacto">Contacto</a></li><li><a href="#solidaridad">Solidaridad</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Uso responsable</h3>
+      <p class="small">Esta plataforma no diagnostica, no trata y no reemplaza la atención médica ni psicológica. Usa volumen moderado y audífonos para los pulsos binaurales. No escuches mientras conduces. La experiencia personal con la música no garantiza curación: ante síntomas persistentes o una urgencia, busca atención profesional.</p>
+    </div>
+  </div>
+  <div class="wrap copy">🔒 El audio se genera en tu navegador y no se sube a ningún servidor. · © <span id="yr"></span> Alpinista Emocional FM</div>
+</footer>
+
+<div class="mini" id="mini"><span id="miniTxt">Sonando</span><canvas id="miniCv" width="140" height="56"></canvas><button id="miniStop" aria-label="Detener todo">■</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* =========================================================
+   CONFIGURACIÓN EDITABLE
+   ========================================================= */
+// Si tienes la URL directa del stream de Zeno (ej. https://stream.zeno.fm/xxxxxxx), ponla aquí
+// para usar el reproductor propio con control de volumen. Si queda vacío, se usa el reproductor oficial de Zeno.
+const RADIO_STREAM = "";
+const ZENO_EMBED = "https://zeno.fm/player/alpinista-emocional-fm";
+const WA = "593995412232";
+// Canciones: reemplaza o añade tus enlaces reales de YouTube / Spotify.
+const SONGS = [
+  {t:"Alpinista Emocional en YouTube", d:"Canciones y frecuencias del proyecto", yt:"https://www.youtube.com/results?search_query=Alpinista+Emocional", sp:"https://open.spotify.com/search/Alpinista%20Emocional", e:"🎵"},
+  {t:"Radio 24 h · Zeno.FM", d:"Música de frecuencias todo el día", yt:"https://zeno.fm/radio/alpinista-emocional-fm/", sp:"", e:"📻"},
+  {t:"Alpinista Emocional en TikTok", d:"Videos, frases y respiraciones", yt:"https://www.tiktok.com/@alpinistaemocional", sp:"", e:"🎬"}
+];
+
+const CAMPS = [
+  {n:1,hz:174,m:"Reconocer",o:"Primera",t:"Campamento base",d:"Todo ascenso comienza por reconocer dónde estamos."},
+  {n:2,hz:285,m:"Reconocer",o:"Primera",t:"Sendero del cuidado",d:"Escuchar al cuerpo y permitirle descansar."},
+  {n:3,hz:396,m:"Reconocer",o:"Primera",t:"Paso de la calma",d:"Nombrar lo que pesa para poder soltarlo."},
+  {n:4,hz:417,m:"Resignificar",o:"Segunda",t:"Puente del cambio",d:"Lo vivido puede tener un nuevo sentido."},
+  {n:5,hz:528,m:"Resignificar",o:"Segunda",t:"Mirador del bienestar",d:"Abrir espacio a la serenidad y la gratitud."},
+  {n:6,hz:639,m:"Resignificar",o:"Segunda",t:"Refugio de los vínculos",d:"Volver a encontrarnos con quienes amamos."},
+  {n:7,hz:741,m:"Proyectar",o:"Tercera",t:"Cresta de la claridad",d:"Elegir con calma el próximo paso."},
+  {n:8,hz:852,m:"Proyectar",o:"Tercera",t:"Ladera de la intuición",d:"Confiar en la voz interior que orienta."},
+  {n:9,hz:963,m:"Proyectar",o:"Tercera",t:"Cumbre de la esperanza",d:"Contemplar el camino recorrido con esperanza."}
+];
+const TONES = [
+  [174,"Añadido posterior","Alivio, sensación de seguridad"],
+  [285,"Añadido posterior","Regeneración de tejidos (sin evidencia)"],
+  [396,"Núcleo moderno (Puleo/Horowitz)","Liberar miedo y culpa"],
+  [417,"Núcleo moderno (Puleo/Horowitz)","Facilitar el cambio"],
+  [528,"Núcleo moderno (Puleo/Horowitz)","Transformación; “reparar el ADN” (sin evidencia)"],
+  [639,"Núcleo moderno (Puleo/Horowitz)","Armonía en las relaciones"],
+  [741,"Núcleo moderno (Puleo/Horowitz)","Expresión y búsqueda de soluciones"],
+  [852,"Núcleo moderno (Puleo/Horowitz)","Intuición, orden interior"],
+  [963,"Añadido posterior","Conexión espiritual, conciencia"]
+];
+const GOALS = {ansiedad:{hz:396,bg:"rain",beat:10,name:"Lluvia"}, estres:{hz:174,bg:"ocean",beat:6,name:"Océano"}, bienestar:{hz:528,bg:"wind",beat:10,name:"Viento"}};
+const NATURE = [
+  {id:"rain",e:"🌧️",n:"Lluvia",d:"Gotas suaves sobre hojas"},
+  {id:"ocean",e:"🌊",n:"Océano",d:"Olas que van y vienen"},
+  {id:"wind",e:"🍃",n:"Viento",d:"Brisa de montaña"},
+  {id:"forest",e:"🐦",n:"Bosque",d:"Aves al amanecer"},
+  {id:"river",e:"🏞️",n:"Río",d:"Agua que fluye"},
+  {id:"fire",e:"🔥",n:"Fogata",d:"Calor del refugio"},
+  {id:"storm",e:"⛈️",n:"Tormenta suave",d:"Lluvia y truenos lejanos"},
+  {id:"night",e:"🌙",n:"Noche",d:"Grillos bajo las estrellas"}
+];
+const INSTR = [
+  {id:"tibetan",e:"🥣",n:"Cuenco tibetano",d:"Resonancia profunda"},
+  {id:"quartz",e:"💎",n:"Cuenco de cuarzo",d:"Tono puro y largo"},
+  {id:"gong",e:"🌕",n:"Gong",d:"Ola de armónicos"},
+  {id:"chimes",e:"🎐",n:"Campanas de viento",d:"Destellos al aire"},
+  {id:"handpan",e:"🛸",n:"Handpan",d:"Melodía meditativa"},
+  {id:"kalimba",e:"🎹",n:"Kalimba",d:"Notas de agua"},
+  {id:"drum",e:"🥁",n:"Tambor chamánico",d:"Latido de la tierra"},
+  {id:"flute",e:"🪈",n:"Flauta nativa",d:"Aliento del valle"},
+  {id:"tanpura",e:"🪕",n:"Tanpura",d:"Bordón envolvente"}
+];
+
+/* =========================================================
+   UTILIDADES
+   ========================================================= */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const rnd=(a,b)=>a+Math.random()*(b-a), pick=a=>a[Math.floor(Math.random()*a.length)];
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast._i);toast._i=setTimeout(()=>t.classList.remove("show"),2600)}
+async function copy(txt){try{await navigator.clipboard.writeText(txt)}catch(e){const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(_){}a.remove()}toast("Copiado ✔")}
+function download(blob,name){const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+function stamp(){const d=new Date();return d.toISOString().slice(0,16).replace(/[:T]/g,"-")}
+function paintRange(r){const p=(r.value-r.min)/(r.max-r.min)*100;r.style.setProperty("--p",p+"%")}
+$$('input[type=range]').forEach(r=>{paintRange(r);r.addEventListener("input",()=>{paintRange(r);const s=r.labels&&r.labels[0]&&r.labels[0].querySelector("span");if(s)s.textContent=r.value})});
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const OfflineCtx=window.OfflineAudioContext||window.webkitOfflineAudioContext;
+const isOffline=ctx=>OfflineCtx&&ctx instanceof OfflineCtx;
+
+/* =========================================================
+   MOTOR DE AUDIO
+   ========================================================= */
+let AC=null, MASTER=null, ANALYSER=null, MEDIADEST=null;
+const noiseCache=new WeakMap();
+function getNoise(ctx,type){
+  let c=noiseCache.get(ctx); if(!c){c={};noiseCache.set(ctx,c)}
+  if(c[type])return c[type];
+  const len=ctx.sampleRate*6, b=ctx.createBuffer(2,len,ctx.sampleRate);
+  for(let ch=0;ch<2;ch++){const d=b.getChannelData(ch);let b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0,last=0;
+    for(let i=0;i<len;i++){const w=Math.random()*2-1;
+      if(type==="white")d[i]=w*.5;
+      else if(type==="pink"){b0=.99886*b0+w*.0555179;b1=.99332*b1+w*.0750759;b2=.969*b2+w*.153852;b3=.8665*b3+w*.3104856;b4=.55*b4+w*.5329522;b5=-.7616*b5-w*.016898;d[i]=(b0+b1+b2+b3+b4+b5+b6+w*.5362)*.11;b6=w*.115926}
+      else{last=(last+.02*w)/1.02;d[i]=last*3.2}}
+    // fundido en el lazo para evitar clics
+    const f=Math.floor(ctx.sampleRate*.05);for(let i=0;i<f;i++){const g=i/f;d[i]*=g;d[len-1-i]*=g}
+  }
+  return c[type]=b;
+}
+function makeIR(ctx,sec,decay){const len=Math.floor(ctx.sampleRate*sec),b=ctx.createBuffer(2,len,ctx.sampleRate);
+  for(let ch=0;ch<2;ch++){const d=b.getChannelData(ch);for(let i=0;i<len;i++){d[i]=(Math.random()*2-1)*Math.pow(1-i/len,decay)*(i<ctx.sampleRate*.012?i/(ctx.sampleRate*.012):1)}}return b}
+function buildMaster(ctx,dest){
+  const input=ctx.createGain(), comp=ctx.createDynamicsCompressor(), out=ctx.createGain();
+  comp.threshold.value=-16;comp.knee.value=14;comp.ratio.value=3.5;comp.attack.value=.008;comp.release.value=.3;
+  const hs=ctx.createBiquadFilter();hs.type="highshelf";hs.frequency.value=9000;hs.gain.value=-2;
+  const lc=ctx.createBiquadFilter();lc.type="highpass";lc.frequency.value=28;
+  const rev=ctx.createConvolver();rev.buffer=makeIR(ctx,3.6,2.6);const revOut=ctx.createGain();revOut.gain.value=.55;
+  input.connect(lc);rev.connect(revOut).connect(lc);lc.connect(hs).connect(comp).connect(out);out.gain.value=.95;out.connect(dest);
+  return {input,send:rev,out};
+}
+function ac(){
+  if(!AC){
+    AC=new (window.AudioContext||window.webkitAudioContext)({latencyHint:"playback"});
+    ANALYSER=AC.createAnalyser();ANALYSER.fftSize=2048;ANALYSER.smoothingTimeConstant=.82;
+    MASTER=buildMaster(AC,ANALYSER);ANALYSER.connect(AC.destination);
+    try{MEDIADEST=AC.createMediaStreamDestination();ANALYSER.connect(MEDIADEST)}catch(e){}
+  }
+  if(AC.state!=="running")AC.resume();
+  return AC;
+}
+function pan(ctx,v){if(ctx.createStereoPanner){const p=ctx.createStereoPanner();p.pan.value=v;return p}return ctx.createGain()}
+function filt(ctx,type,f,q=.7){const b=ctx.createBiquadFilter();b.type=type;b.frequency.value=f;b.Q.value=q;return b}
+function gain(ctx,v){const g=ctx.createGain();g.gain.value=v;return g}
+
+/* Voz: agrupa nodos, permite fundidos y limpieza */
+class Voice{
+  constructor(ctx,master,level=1,dur=0){
+    this.ctx=ctx;this.dur=dur;this.srcs=[];this.scheds=[];this.timers=[];
+    // salida seca -> bus ; envío -> sendBus -> sendFollow (sigue al volumen del bus) -> reverberación
+    this.bus=gain(ctx,0);this.bus.connect(master.input);
+    this.sendFollow=gain(ctx,0);this.sendFollow.connect(master.send);
+    this.sendBus=gain(ctx,.5);this.sendBus.connect(this.sendFollow);
+    this.out=gain(ctx,1);this.out.connect(this.bus);
+    this.send=gain(ctx,1);this.send.connect(this.sendBus);
+    this.lv=[this.bus.gain,this.sendFollow.gain];
+    const t=ctx.currentTime,ramp=isOffline(ctx)?.05:1.8;
+    this.lv.forEach(p=>{p.setValueAtTime(0,t);p.linearRampToValueAtTime(level,t+ramp)});
+    this.level=level;
+  }
+  reg(s){this.srcs.push(s);return s}
+  src(node,t){this.reg(node);node.start(t??this.ctx.currentTime);return node}
+  noise(type,offset=true){const s=this.ctx.createBufferSource();s.buffer=getNoise(this.ctx,type);s.loop=true;this.reg(s);s.start(this.ctx.currentTime,offset?Math.random()*5:0);return s}
+  lfo(rate,depth,param,type="sine"){const o=this.ctx.createOscillator();o.type=type;o.frequency.value=rate;const g=gain(this.ctx,depth);o.connect(g).connect(param);this.src(o);return o}
+  every(fn){ // fn(t) -> intervalo
+    const ctx=this.ctx;let t=ctx.currentTime+.15;
+    if(isOffline(ctx)){while(t<this.dur){t+=Math.max(.01,fn(t))}return}
+    const s={stop:false};this.scheds.push(s);
+    const tick=()=>{if(s.stop)return;while(t<ctx.currentTime+.7){t+=Math.max(.01,fn(t))}};tick();
+    s.id=setInterval(tick,160);
+  }
+  setLevel(v){this.level=v;this.lv.forEach(p=>p.setTargetAtTime(v,this.ctx.currentTime,.15))}
+  fadeTo(v,at,end){this.lv.forEach(p=>{p.setValueAtTime(this.level,at);p.linearRampToValueAtTime(v,end)})}
+  stop(fade=1.5){
+    this.scheds.forEach(s=>{s.stop=true;clearInterval(s.id)});this.timers.forEach(clearTimeout);
+    const t=this.ctx.currentTime;
+    this.lv.forEach(p=>{p.cancelScheduledValues(t);p.setValueAtTime(p.value,t);p.linearRampToValueAtTime(0,t+fade)});
+    setTimeout(()=>{this.srcs.forEach(s=>{try{s.stop()}catch(e){}});try{this.bus.disconnect();this.sendFollow.disconnect()}catch(e){}},fade*1000+300);
+  }
+}
+
+/* --- piezas de síntesis reutilizables --- */
+function env(g,t,a,peak,dec,curve="exp"){g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(peak,t+a);if(curve==="exp")g.gain.exponentialRampToValueAtTime(.0001,t+a+dec);else g.gain.linearRampToValueAtTime(0,t+a+dec)}
+function bell(v,dest,t,f,amp,dec=4,p=0){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(dest);
+  [[1,1],[2.0,.45],[2.76,.32],[5.4,.12],[8.93,.05]].forEach(([r,w],i)=>{const fr=f*r;if(fr>16000)return;const o=ctx.createOscillator();o.frequency.value=fr;const g=gain(ctx,0);o.connect(g).connect(pn);env(g,t,.004,amp*w,dec/(1+i*.8));o.start(t);o.stop(t+dec+.2)})}
+function bowl(v,dest,t,f,type,amp,p=0){const ctx=v.ctx,pn=pan(ctx,p);pn.connect(dest);
+  const P=type==="quartz"?[[1,1,16],[2,.22,9],[3,.07,6],[4.02,.03,4]]:[[1,1,11],[2.71,.55,8],[5.13,.3,5],[8.4,.14,3.5],[12.1,.06,2]];
+  const att=type==="quartz"?.9:.012;
+  P.forEach(([r,w,d],i)=>{[-1,1].forEach(s=>{const o=ctx.createOscillator();o.frequency.value=f*r+s*(.35+i*.45);const g=gain(ctx,0);o.connect(g).connect(pn);env(g,t,att,amp*w*.5,d);o.start(t);o.stop(t+att+d+.2)})});
+  if(type!=="quartz"){const n=ctx.createBufferSource();n.buffer=getNoise(ctx,"white");const bp=filt(ctx,"bandpass",f*3.2,3);const g=gain(ctx,0);n.connect(bp).connect(g).connect(pn);env(g,t,.002,amp*.25,.08);n.start(t,Math.random()*4);n.stop(t+.2)}}
+function burst(v,dest,t,type,fType,ff,q,amp,a,d,p=0){const ctx=v.ctx,n=ctx.createBufferSource();n.buffer=getNoise(ctx,type);const f=filt(ctx,fType,ff,q),g=gain(ctx,0),pn=pan(ctx,p);n.connect(f).connect(g).connect(pn).connect(dest);env(g,t,a,amp,d);n.start(t,Math.random()*5);n.stop(t+a+d+.1)}
+
+/* --- AMBIENTES DE NATURALEZA --- */
+const NAT={
+  rain(v,o,lv=1){const n=v.noise("pink"),hp=filt(v.ctx,"highpass",450),lp=filt(v.ctx,"lowpass",7000),g=gain(v.ctx,.42*lv);n.connect(hp).connect(lp).connect(g).connect(o);g.connect(v.send);
+    const r=v.noise("brown"),rl=filt(v.ctx,"lowpass",260),rg=gain(v.ctx,.12*lv);r.connect(rl).connect(rg).connect(o);
+    v.lfo(.06,.1*lv,g.gain);
+    v.every(t=>{burst(v,o,t,"white","bandpass",rnd(1800,6200),rnd(6,14),rnd(.04,.16)*lv,.002,rnd(.02,.06),rnd(-.9,.9));return rnd(.03,.11)});},
+  ocean(v,o,lv=1){const ctx=v.ctx,n=v.noise("brown"),lp=filt(ctx,"lowpass",700),g=gain(ctx,.5*lv);n.connect(lp).connect(g).connect(o);g.connect(v.send);
+    v.lfo(.075,520,lp.frequency);v.lfo(.075,.32*lv,g.gain);v.lfo(.031,.12*lv,g.gain);
+    const f=v.noise("pink"),hp=filt(ctx,"highpass",2200),fg=gain(ctx,.06*lv);f.connect(hp).connect(fg).connect(o);v.lfo(.075,.055*lv,fg.gain);},
+  wind(v,o,lv=1){const ctx=v.ctx,n=v.noise("pink"),bp=filt(ctx,"bandpass",600,.9),g=gain(ctx,.6*lv);n.connect(bp).connect(g).connect(o);g.connect(v.send);
+    v.lfo(.05,330,bp.frequency);v.lfo(.13,120,bp.frequency);v.lfo(.04,.3*lv,g.gain);
+    const w=v.noise("white"),wb=filt(ctx,"bandpass",1300,14),wg=gain(ctx,.05*lv);w.connect(wb).connect(wg).connect(o);wg.connect(v.send);v.lfo(.07,500,wb.frequency);v.lfo(.09,.04*lv,wg.gain);},
+  forest(v,o,lv=1){NAT.wind(v,o,.35*lv);const ctx=v.ctx;
+    v.every(t=>{const base=rnd(2400,4600),k=Math.floor(rnd(2,6)),p=rnd(-.8,.8);let tt=t;
+      for(let i=0;i<k;i++){const os=ctx.createOscillator(),g=gain(ctx,0),pn=pan(ctx,p);os.type="sine";const f0=base*rnd(.9,1.1);os.frequency.setValueAtTime(f0,tt);os.frequency.exponentialRampToValueAtTime(f0*rnd(1.15,1.5),tt+.07);os.frequency.exponentialRampToValueAtTime(f0*.9,tt+.12);
+        os.connect(g).connect(pn).connect(o);pn.connect(v.send);env(g,tt,.01,.07*lv,.11);os.start(tt);os.stop(tt+.2);tt+=rnd(.1,.2)}
+      return rnd(1.2,4.5)});},
+  river(v,o,lv=1){const ctx=v.ctx,n=v.noise("white"),bp=filt(ctx,"bandpass",1000,.5),lp=filt(ctx,"lowpass",3200),g=gain(ctx,.32*lv);n.connect(bp).connect(lp).connect(g).connect(o);g.connect(v.send);
+    const b=v.noise("brown"),bl=filt(ctx,"lowpass",500),bg=gain(ctx,.3*lv);b.connect(bl).connect(bg).connect(o);v.lfo(.2,.06*lv,g.gain);
+    v.every(t=>{const os=ctx.createOscillator(),gg=gain(ctx,0),pn=pan(ctx,rnd(-.7,.7));const f=rnd(350,1300);os.frequency.setValueAtTime(f,t);os.frequency.exponentialRampToValueAtTime(f*1.7,t+.05);os.connect(gg).connect(pn).connect(o);env(gg,t,.005,.035*lv,.05);os.start(t);os.stop(t+.1);return rnd(.03,.16)});},
+  fire(v,o,lv=1){const ctx=v.ctx,n=v.noise("brown"),lp=filt(ctx,"lowpass",900),g=gain(ctx,.38*lv);n.connect(lp).connect(g).connect(o);v.lfo(.6,.08*lv,g.gain);v.lfo(1.7,.04*lv,g.gain);
+    v.every(t=>{const k=Math.random()<.25?Math.floor(rnd(2,5)):1;for(let i=0;i<k;i++)burst(v,o,t+i*rnd(.01,.04),"white","highpass",rnd(1500,4000),.7,rnd(.08,.35)*lv,.001,rnd(.004,.02),rnd(-.6,.6));return rnd(.05,.45)});},
+  storm(v,o,lv=1){NAT.rain(v,o,1.15*lv);
+    let first=true;
+    v.every(t=>{if(first){first=false;return rnd(4,8)}
+      burst(v,o,t,"brown","lowpass",rnd(120,200),.7,rnd(.5,.9)*lv,rnd(.15,.5),rnd(4,7),rnd(-.5,.5));burst(v,v.send,t,"brown","lowpass",320,.7,.25*lv,.1,3);return rnd(12,28)});},
+  night(v,o,lv=1){NAT.wind(v,o,.22*lv);const ctx=v.ctx;
+    [[-.6,4400],[.55,4750]].forEach(([p,f],idx)=>{v.every(t=>{for(let i=0;i<3;i++){const os=ctx.createOscillator(),g=gain(ctx,0),pn=pan(ctx,p);os.frequency.value=f;os.connect(g).connect(pn).connect(o);const tt=t+i*.035;g.gain.setValueAtTime(0,tt);g.gain.linearRampToValueAtTime(.035*lv,tt+.006);g.gain.linearRampToValueAtTime(0,tt+.022);os.start(tt);os.stop(tt+.03)}return rnd(.55,1.1)+idx*.07})});}
+};
+
+/* --- INSTRUMENTOS --- */
+const midi=m=>440*Math.pow(2,(m-69)/12);
+const INS={
+  tibetan(v,o){const mix=gain(v.ctx,1);mix.connect(o);mix.connect(v.send);v.every(t=>{bowl(v,mix,t,pick([110,130.8,146.8,164.8]),"tibetan",.55,rnd(-.4,.4));return rnd(7,11)})},  quartz(v,o){v.every(t=>{bowl(v,o,t,pick([261.6,293.7,329.6,392,440]),"quartz",.45,rnd(-.5,.5));return rnd(8,13)})},
+  gong(v,o){const ctx=v.ctx;v.every(t=>{const f=rnd(62,78),pn=pan(ctx,0);pn.connect(o);pn.connect(v.send);
+      [1,1.48,2.03,2.63,3.21,4.12,5.47,6.9,8.3].forEach((r,i)=>{const os=ctx.createOscillator(),g=gain(ctx,0);os.frequency.value=f*r*rnd(.995,1.005);os.connect(g).connect(pn);const a=i<2?.02:rnd(.6,2.2);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.22/(1+i*.35),t+a);g.gain.exponentialRampToValueAtTime(.0001,t+a+rnd(7,13)-i*.4);os.start(t);os.stop(t+16)});
+      burst(v,pn,t,"brown","lowpass",400,.7,.4,.005,1.2);return rnd(14,20)})},
+  chimes(v,o){const sc=[72,74,76,79,81,84,86,88,91].map(midi);v.every(t=>{const k=Math.random()<.3?Math.floor(rnd(2,5)):1;for(let i=0;i<k;i++){const tt=t+i*rnd(.06,.2);bell(v,o,tt,pick(sc),.1,rnd(3,5.5),rnd(-.9,.9));bell(v,v.send,tt,pick(sc),.05,3)}return rnd(.4,2.6)})},
+  handpan(v,o){const sc=[50,57,58,60,62,64,65,69,72].map(midi);let idx=4;const ctx=v.ctx;
+    v.every(t=>{idx=clamp(idx+Math.round(rnd(-2.4,2.4)),0,sc.length-1);const f=sc[idx],pn=pan(ctx,rnd(-.3,.3));pn.connect(o);pn.connect(v.send);
+      [[1,.5,3.2],[2,.22,1.6],[3,.08,.8],[4.1,.04,.4]].forEach(([r,w,d])=>{const os=ctx.createOscillator(),g=gain(ctx,0);os.frequency.value=f*r;os.connect(g).connect(pn);env(g,t,.006,w*.7,d);os.start(t);os.stop(t+d+.1)});
+      if(Math.random()<.18)return rnd(1.8,3);return pick([.38,.38,.76,.76,.57,1.14])})},
+  kalimba(v,o){const sc=[72,74,76,79,81,84,86,88].map(midi);let idx=3;const ctx=v.ctx;
+    v.every(t=>{idx=clamp(idx+Math.round(rnd(-2.2,2.2)),0,sc.length-1);const f=sc[idx],pn=pan(ctx,rnd(-.5,.5));pn.connect(o);pn.connect(v.send);
+      const os=ctx.createOscillator(),g=gain(ctx,0);os.type="triangle";os.frequency.value=f;os.connect(g).connect(pn);env(g,t,.003,.28,1.6);os.start(t);os.stop(t+1.8);
+      const tn=ctx.createOscillator(),g2=gain(ctx,0);tn.frequency.value=f*6.2;tn.connect(g2).connect(pn);env(g2,t,.001,.08,.07);tn.start(t);tn.stop(t+.1);
+      return Math.random()<.15?rnd(1.5,2.6):pick([.3,.3,.6,.45])})},
+  drum(v,o){const ctx=v.ctx;let k=0;
+    v.every(t=>{const strong=k%2===0;k++;const os=ctx.createOscillator(),g=gain(ctx,0);os.frequency.setValueAtTime(strong?120:100,t);os.frequency.exponentialRampToValueAtTime(48,t+.35);os.connect(g).connect(o);g.connect(v.send);env(g,t,.004,strong?.9:.6,.9);os.start(t);os.stop(t+1.1);
+      burst(v,o,t,"brown","lowpass",500,.7,strong?.35:.22,.002,.12);return strong?.3:.75})},
+  flute(v,o){const sc=[69,72,74,76,79,81].map(midi);let idx=2;const ctx=v.ctx;
+    v.every(t=>{if(Math.random()<.2)return rnd(1,2.5);idx=clamp(idx+Math.round(rnd(-1.6,1.6)),0,sc.length-1);const f=sc[idx],d=rnd(1.4,3.2),pn=pan(ctx,0);pn.connect(o);pn.connect(v.send);
+      const os=ctx.createOscillator(),os2=ctx.createOscillator(),g=gain(ctx,0),g2=gain(ctx,.18);os.frequency.value=f;os2.type="triangle";os2.frequency.value=f;os.connect(g);os2.connect(g2).connect(g);g.connect(pn);
+      const vb=ctx.createOscillator(),vg=gain(ctx,0);vb.frequency.value=5.2;vb.connect(vg);vg.connect(os.frequency);vg.connect(os2.frequency);vg.gain.setValueAtTime(0,t);vg.gain.linearRampToValueAtTime(f*.007,t+.6);
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.2,t+.25);g.gain.setValueAtTime(.2,t+d-.5);g.gain.linearRampToValueAtTime(0,t+d);
+      [os,os2,vb].forEach(n=>{n.start(t);n.stop(t+d+.05)});
+      burst(v,pn,t,"white","bandpass",f*2,2,.045,.2,d-.2);return d+rnd(.15,.6)})},
+  tanpura(v,o){const ctx=v.ctx,notes=[130.81,196,261.63,130.81];let i=0;
+    v.every(t=>{const f=notes[i%4];i++;const pn=pan(ctx,(i%2?.25:-.25));pn.connect(o);pn.connect(v.send);
+      [-.6,.6].forEach(dt=>{const os=ctx.createOscillator(),lp=filt(ctx,"lowpass",2200,1.5),g=gain(ctx,0);os.type="sawtooth";os.frequency.value=f+dt;os.connect(lp).connect(g).connect(pn);lp.frequency.setValueAtTime(3200,t);lp.frequency.exponentialRampToValueAtTime(700,t+4);env(g,t,.02,.06,4.5);os.start(t);os.stop(t+4.7)});
+      return 1.05})}
+};
+
+/* --- ESTUDIO --- */
+function studioGraph(v,s){
+  const ctx=v.ctx,o=v.out,P={};
+  // frecuencia principal + binaural
+  const toneG=gain(ctx,s.tone*.16),trem=gain(ctx,1);P.tone=toneG;toneG.connect(trem).connect(o);v.lfo(.1,.12,trem.gain); // respiración lenta del tono
+  const merger=ctx.createChannelMerger(2);merger.connect(toneG);
+  const oL=ctx.createOscillator(),oR=ctx.createOscillator();oL.frequency.value=s.hz;oR.frequency.value=s.hz+(s.beat||0);
+  oL.connect(merger,0,0);oR.connect(merger,0,1);v.src(oL);v.src(oR);
+  // colchón
+  const base=s.hz>=200?s.hz/2:s.hz,padF=filt(ctx,"lowpass",900,.8),padG=gain(ctx,s.pad*.045);P.pad=padG;padF.connect(padG).connect(o);padG.connect(v.send);
+  v.lfo(.045,350,padF.frequency);
+  [1,1.5,2,3].forEach((r,i)=>[-4,4].forEach(c=>{const os=ctx.createOscillator();os.type=i<2?"sawtooth":"triangle";os.frequency.value=base*r;os.detune.value=c+rnd(-2,2);const g=gain(ctx,1/(1+i));os.connect(g).connect(padF);v.src(os)}));
+  // ambiente
+  const an=v.noise("pink"),ab=filt(ctx,"bandpass",520,.6),ag=gain(ctx,s.amb*.13);P.amb=ag;an.connect(ab).connect(ag).connect(v.send);ag.connect(o);v.lfo(.03,260,ab.frequency);
+  // brillo
+  const shG=gain(ctx,s.shine*.018);P.shine=shG;shG.connect(o);shG.connect(v.send);
+  [4,6].forEach(r=>{const f=s.hz*r;if(f>9000)return;const os=ctx.createOscillator();os.frequency.value=f;const g=gain(ctx,.5);os.connect(g).connect(shG);v.lfo(rnd(.12,.25),.45,g.gain);v.src(os)});
+  // eco (delay estéreo con realimentación)
+  const dIn=gain(ctx,1),dl=ctx.createDelay(2),dr=ctx.createDelay(2),fb=gain(ctx,.25+s.echo*.35),wet=gain(ctx,s.echo*.55),dlp=filt(ctx,"lowpass",3500);
+  dl.delayTime.value=.42;dr.delayTime.value=.63;dIn.connect(dl);dl.connect(dlp).connect(dr);dr.connect(fb).connect(dl);
+  const mg=ctx.createChannelMerger(2);dl.connect(mg,0,0);dr.connect(mg,0,1);mg.connect(wet).connect(o);P.wet=wet;P.fb=fb;
+  P.send=v.sendBus;v.sendBus.gain.value=.25+s.echo*.6;
+  // campanas
+  const scale=[1,9/8,5/4,3/2,5/3,2];let bf=s.hz;while(bf<700)bf*=2;while(bf>1400)bf/=2;
+  P.bellsLv=s.bells;
+  v.every(t=>{const lv=P.bellsLv;if(lv>.01){const f=bf*pick(scale)*(Math.random()<.3?2:1);const bg=gain(ctx,1);bg.connect(o);bg.connect(dIn);bell(v,bg,t,f,.07*lv,rnd(3,5),rnd(-.8,.8))}return rnd(1.6,5.5)});
+  // cuencos
+  P.bowlLv=s.bowl;P.bowlType=s.bowlType;
+  let bowlF=s.hz;while(bowlF>330)bowlF/=2;
+  v.every(t=>{if(P.bowlType!=="off"&&P.bowlLv>.01)bowl(v,o,t,bowlF,P.bowlType,.32*P.bowlLv,rnd(-.3,.3));return rnd(9,14)});
+  // fondo de naturaleza
+  if(s.bg&&s.bg!=="none"&&NAT[s.bg]){const bgG=gain(ctx,.75);bgG.connect(o);NAT[s.bg](v,bgG,1)}
+  return P;
+}
+
+/* WAV */
+function encodeWAV(buf){const ch=buf.numberOfChannels,sr=buf.sampleRate,len=buf.length,data=new DataView(new ArrayBuffer(44+len*ch*2));
+  const w=(o,s)=>{for(let i=0;i<s.length;i++)data.setUint8(o+i,s.charCodeAt(i))};
+  w(0,"RIFF");data.setUint32(4,36+len*ch*2,true);w(8,"WAVE");w(12,"fmt ");data.setUint32(16,16,true);data.setUint16(20,1,true);data.setUint16(22,ch,true);data.setUint32(24,sr,true);data.setUint32(28,sr*ch*2,true);data.setUint16(32,ch*2,true);data.setUint16(34,16,true);w(36,"data");data.setUint32(40,len*ch*2,true);
+  const chans=[];for(let c=0;c<ch;c++)chans.push(buf.getChannelData(c));let off=44;
+  for(let i=0;i<len;i++)for(let c=0;c<ch;c++){const s=clamp(chans[c][i],-1,1);data.setInt16(off,s<0?s*0x8000:s*0x7fff,true);off+=2}
+  return new Blob([data],{type:"audio/wav"})}
+async function renderWAV(sec,build,name,btn){
+  if(!OfflineCtx){toast("Tu navegador no permite exportar WAV");return}
+  const old=btn.textContent;btn.disabled=true;btn.textContent="Generando…";
+  try{
+    const sr=44100,ctx=new OfflineCtx(2,sr*sec,sr),m=buildMaster(ctx,ctx.destination);
+    const v=new Voice(ctx,m,1,sec);build(v);
+    const fo=Math.min(3,sec*.1);v.fadeTo(0,sec-fo,sec-.02);
+    const buf=await ctx.startRendering();download(encodeWAV(buf),name);toast("WAV descargado ✔");
+  }catch(e){console.error(e);toast("No se pudo generar el WAV")}
+  btn.disabled=false;btn.textContent=old;
+}
+
+/* =========================================================
+   GESTOR DE REPRODUCCIÓN
+   ========================================================= */
+const active={studio:null,nature:{},ins:{}};
+function anyPlaying(){return !!active.studio||Object.keys(active.nature).length||Object.keys(active.ins).length}
+function updateMini(){const m=$("#mini"),p=anyPlaying();m.classList.toggle("show",p);
+  const names=[];if(active.studio)names.push(state.hz+" Hz");Object.keys(active.nature).forEach(k=>names.push(NATURE.find(x=>x.id===k).n));Object.keys(active.ins).forEach(k=>names.push(INSTR.find(x=>x.id===k).n));
+  $("#miniTxt").textContent=names.slice(0,2).join(" · ")+(names.length>2?" +"+(names.length-2):"")}
+function stopAll(){stopStudio();Object.keys(active.nature).forEach(k=>toggleSound("nature",k,false));Object.keys(active.ins).forEach(k=>toggleSound("ins",k,false));updateMini()}
+$("#miniStop").onclick=stopAll;
+
+/* =========================================================
+   ESTUDIO - ESTADO Y UI
+   ========================================================= */
+const state={camp:0,hz:174,beat:10,bg:"rain",tone:.6,bowl:.5,bowlType:"quartz",pad:.55,amb:.45,bells:.4,shine:.4,echo:.55,phrase:"Un paso a la vez, sigo subiendo.",mark:"@alpinistaemocional",anim:false,animT:0};
+function studioSettings(){return {hz:state.hz,beat:state.beat,bg:state.bg,tone:state.tone,bowl:state.bowl,bowlType:state.bowlType,pad:state.pad,amb:state.amb,bells:state.bells,shine:state.shine,echo:state.echo}}
+let studioP=null;
+function startStudio(){const ctx=ac();if(active.studio){active.studio.stop(1.2)}const v=new Voice(ctx,MASTER,1);studioP=studioGraph(v,studioSettings());active.studio=v;$("#playStudio").textContent="❚❚ Pausar";updateMini()}
+function stopStudio(){if(active.studio){active.studio.stop(1.2);active.studio=null;studioP=null}$("#playStudio").textContent="▶ Escuchar campamento";updateMini()}
+function restartIfPlaying(){if(active.studio)startStudio()}
+const campsEl=$("#camps");
+CAMPS.forEach((c,i)=>{const b=document.createElement("button");b.className="camp";b.dataset.m=c.m;b.innerHTML=`<span class="mt">${c.m}</span><b>${c.hz} Hz</b><small>Campamento ${c.n}</small>`;b.onclick=()=>selectCamp(i,true);campsEl.appendChild(b)});
+function selectCamp(i,restart){state.camp=i;state.hz=CAMPS[i].hz;$$(".camp").forEach((b,j)=>b.classList.toggle("on",j===i));const c=CAMPS[i];
+  $("#ciMount").textContent=`${c.o} montaña · ${c.m}`;$("#ciTitle").textContent=`Campamento ${c.n} · ${c.hz} Hz`;$("#ciDesc").textContent=c.d;state.animT=performance.now();if(restart)restartIfPlaying()}
+selectCamp(0,false);
+function segInit(id,key,cb){$$("#"+id+" button").forEach(b=>b.onclick=()=>{$$("#"+id+" button").forEach(x=>x.classList.toggle("on",x===b));state[key]=key==="beat"?+b.dataset.v:b.dataset.v;cb&&cb()})}
+function segSet(id,val){$$("#"+id+" button").forEach(x=>x.classList.toggle("on",x.dataset.v==String(val)))}
+segInit("beatSeg","beat",restartIfPlaying);segInit("bgSeg","bg",restartIfPlaying);
+function applyGoal(g,restart=true){const G=GOALS[g];if(!G)return;const i=CAMPS.findIndex(c=>c.hz===G.hz);state.bg=G.bg;state.beat=G.beat;segSet("bgSeg",G.bg);segSet("beatSeg",G.beat);$("#goal").value=g;selectCamp(i,false);if(restart)restartIfPlaying()}
+$("#goal").onchange=e=>applyGoal(e.target.value);
+const live=(id,key,fn)=>$("#"+id).addEventListener("input",e=>{state[key]=e.target.value/100;if(studioP)fn(studioP,state[key])});
+const T=(p,v)=>p.setTargetAtTime(v,AC.currentTime,.12);
+live("toneVol","tone",(P,v)=>T(P.tone.gain,v*.16));
+live("lPad","pad",(P,v)=>T(P.pad.gain,v*.045));
+live("lAmb","amb",(P,v)=>T(P.amb.gain,v*.13));
+live("lShine","shine",(P,v)=>T(P.shine.gain,v*.018));
+live("lBells","bells",(P,v)=>{P.bellsLv=v});
+live("bowlVol","bowl",(P,v)=>{P.bowlLv=v});
+live("lEcho","echo",(P,v)=>{T(P.wet.gain,v*.55);T(P.fb.gain,.25+v*.35);T(P.send.gain,.25+v*.6)});
+$("#bowlType").onchange=e=>{state.bowlType=e.target.value;if(studioP)studioP.bowlType=state.bowlType};
+$("#phrase").oninput=e=>{state.phrase=e.target.value;state.animT=performance.now()};
+$("#mark").oninput=e=>state.mark=e.target.value;
+$("#playStudio").onclick=()=>active.studio?stopStudio():startStudio();
+$("#animMsg").onclick=()=>{state.anim=!state.anim;state.animT=performance.now();$("#animMsg").textContent=state.anim?"✨ Mensaje animado":"✨ Animar el mensaje";$("#animMsg").classList.toggle("green",state.anim)};
+$("#stopAll").onclick=stopAll;
+$("#copyTxt").onclick=()=>{const c=CAMPS[state.camp];copy(`${state.phrase}\n\nCampamento ${c.n} · ${c.hz} Hz · ${c.m}\n${c.d}\n\n${state.mark} · Alpinista Emocional FM\n${location.href.split("#")[0]}`)};
+$("#share").onclick=async()=>{const data={title:"Alpinista Emocional FM",text:state.phrase+" · Frecuencias de las Tres Montañas",url:location.href.split("#")[0]};
+  if(navigator.share){try{await navigator.share(data)}catch(e){}}else copy(data.text+"\n"+data.url)};
+$("#dlWav").onclick=e=>{const c=CAMPS[state.camp];renderWAV(+$("#wavDur").value,v=>studioGraph(v,studioSettings()),`alpinista-campamento${c.n}-${c.hz}Hz-${stamp()}.wav`,e.currentTarget)};
+
+/* --- grabación --- */
+let recorder=null,recTimer=null,progT=null;
+function pickMime(list){if(!window.MediaRecorder)return null;for(const m of list){if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(m))return m}return ""}
+function startProgress(sec){const p=$("#prog"),i=p.firstElementChild,t0=performance.now();p.style.display="block";clearInterval(progT);progT=setInterval(()=>{const k=(performance.now()-t0)/1000/sec;i.style.width=Math.min(100,k*100)+"%";if(k>=1)clearInterval(progT)},250)}
+function endProgress(){clearInterval(progT);$("#prog").style.display="none";$("#prog").firstElementChild.style.width="0"}
+function record(kind){
+  if(recorder){recorder.stop();return}
+  ac();if(!window.MediaRecorder||!MEDIADEST){toast("Tu navegador no permite grabar");return}
+  if(!active.studio)startStudio();
+  const sec=+$("#recDur").value;let stream,mime,ext;
+  if(kind==="video"){const cv=$("#stage");if(!cv.captureStream){toast("Tu navegador no permite grabar video");return}
+    stream=new MediaStream([...cv.captureStream(30).getVideoTracks(),...MEDIADEST.stream.getAudioTracks()]);
+    mime=pickMime(["video/mp4;codecs=avc1.42E01E,mp4a.40.2","video/mp4","video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm"]);}
+  else{stream=MEDIADEST.stream;mime=pickMime(["audio/mp4","audio/webm;codecs=opus","audio/webm","audio/ogg"])}
+  ext=(mime||"").includes("mp4")?(kind==="video"?"mp4":"m4a"):"webm";
+  const chunks=[];try{recorder=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:5e6,audioBitsPerSecond:192e3}:undefined)}catch(e){recorder=new MediaRecorder(stream)}
+  const btn=kind==="video"?$("#recVideo"):$("#recAudio"),label=btn.textContent;
+  recorder.ondataavailable=e=>e.data&&e.data.size&&chunks.push(e.data);
+  recorder.onstop=()=>{clearTimeout(recTimer);endProgress();$("#recBadge").style.display="none";btn.textContent=label;
+    const blob=new Blob(chunks,{type:recorder.mimeType||mime||"video/webm"});recorder=null;
+    const c=CAMPS[state.camp];download(blob,`alpinista-${kind==="video"?"tiktok":"audio"}-${c.hz}Hz-${stamp()}.${ext}`);toast(kind==="video"?"Video listo para TikTok ✔":"Audio grabado ✔")};
+  recorder.start(1000);btn.textContent="■ Detener grabación";if(kind==="video"){$("#recBadge").style.display="block";state.animT=performance.now()}
+  startProgress(sec);recTimer=setTimeout(()=>recorder&&recorder.stop(),sec*1000);
+}
+$("#recVideo").onclick=()=>record("video");$("#recAudio").onclick=()=>record("audio");
+
+/* =========================================================
+   NATURALEZA E INSTRUMENTOS
+   ========================================================= */
+const groups={nature:{list:NATURE,gen:NAT,grid:"#natGrid",vol:"#natVol",timer:"#natTimer",left:"#natLeft"},ins:{list:INSTR,gen:INS,grid:"#insGrid",vol:"#insVol",timer:"#insTimer",left:"#insLeft"}};
+Object.entries(groups).forEach(([g,G])=>{
+  G.list.forEach(it=>{const b=document.createElement("button");b.className="snd";b.dataset.id=it.id;b.innerHTML=`<span class="em">${it.e}</span><b>${it.n}</b><small>${it.d}</small><div class="eq"><i></i><i></i><i></i><i></i></div>`;b.onclick=()=>toggleSound(g,it.id);$(G.grid).appendChild(b)});
+  $(G.vol).addEventListener("input",e=>Object.values(active[g]).forEach(v=>v.setLevel(e.target.value/100)));
+  $(G.timer).addEventListener("change",()=>setTimer(g));
+});
+function toggleSound(g,id,force){const G=groups[g],on=!!active[g][id],want=force??!on;const btn=$(`${G.grid} [data-id="${id}"]`);
+  if(want&&!on){const ctx=ac(),v=new Voice(ctx,MASTER,$(G.vol).value/100);G.gen[id](v,v.out,1);active[g][id]=v;btn.classList.add("on");if(!G._t)setTimer(g)}
+  else if(!want&&on){active[g][id].stop(1.5);delete active[g][id];btn.classList.remove("on");if(!Object.keys(active[g]).length){clearInterval(G._t);G._t=null;$(G.left).textContent=""}}
+  updateMini()}
+function setTimer(g){const G=groups[g],min=+$(G.timer).value;clearInterval(G._t);G._t=null;$(G.left).textContent="";if(!min||!Object.keys(active[g]).length)return;
+  const end=Date.now()+min*60000;G._t=setInterval(()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));$(G.left).textContent=`⏱ ${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;if(s<=0){Object.keys(active[g]).forEach(k=>toggleSound(g,k,false));toast("Temporizador terminado · buen descanso 🌙")}},1000)}
+$("#natStop").onclick=()=>Object.keys(active.nature).forEach(k=>toggleSound("nature",k,false));
+$("#insStop").onclick=()=>Object.keys(active.ins).forEach(k=>toggleSound("ins",k,false));
+function groupWav(g,btn){const G=groups[g];let ids=Object.keys(active[g]);if(!ids.length)ids=[G.list[0].id];
+  renderWAV(60,v=>{ids.forEach(id=>G.gen[id](v,v.out,1))},`alpinista-${ids.join("-")}-${stamp()}.wav`,btn)}
+$("#natWav").onclick=e=>groupWav("nature",e.currentTarget);$("#insWav").onclick=e=>groupWav("ins",e.currentTarget);
+
+/* =========================================================
+   ASISTENTE (Llegar · Preparar · Respirar · Integrar)
+   ========================================================= */
+let mood="ansiedad";
+$$("#moods .choice").forEach(c=>c.onclick=()=>{mood=c.dataset.mood;$$("#moods .choice").forEach(x=>x.classList.toggle("on",x===c))});
+$("#intensity").addEventListener("input",e=>$("#intVal").textContent=e.target.value);
+function goStep(n){$$(".pane").forEach(p=>p.classList.toggle("on",+p.dataset.pane===n));$$("#steps span").forEach((s,i)=>{s.classList.toggle("on",i===n-1);s.classList.toggle("done",i<n-1)});
+  if(n===2){const G=GOALS[mood];$("#pFreq").textContent=G.hz+" Hz";$("#pBg").textContent=G.name;$("#pBeat").textContent=G.beat+" Hz"}
+  if(n===4){const iv=$("#intensity").value;$("#before").value=iv;$("#beforeV").textContent=iv;paintRange($("#before"));const a=Math.max(1,iv-1);$("#after").value=a;$("#afterV").textContent=a;paintRange($("#after"));renderLog()}
+  $("#bienvenida").scrollIntoView({behavior:"smooth",block:"start"})}
+$$("[data-go]").forEach(b=>b.onclick=()=>goStep(+b.dataset.go));
+$("#prepBreath").onclick=()=>{applyGoal(mood,false);state.tone=.45;startStudio();goStep(3)};
+$("#prepSkip").onclick=()=>{applyGoal(mood,false);location.hash="#estudio"};
+let bRun=null;
+function breathe(){if(bRun)return;const c=$("#bcircle");let cyc=0;$("#bStart").disabled=true;
+  const ctx=ac();const chime=f=>{const v={ctx};bell(v,MASTER.input,ctx.currentTime+.02,f,.05,2.5)};
+  const phase=(txt,sec,cls,f)=>new Promise(res=>{c.classList.remove("in","out");void c.offsetWidth;c.classList.add(cls);$("#bText").textContent=txt;chime(f);let s=sec;$("#bCount").textContent=s;
+    const id=setInterval(()=>{s--;if(s>0)$("#bCount").textContent=s;else{clearInterval(id);res()}},1000);bRun={id}});
+  (async()=>{for(cyc=1;cyc<=5;cyc++){$("#bCycle").textContent=`Ciclo ${cyc} de 5`;await phase("Inhala",4,"in",659.25);if(!bRun)return;await phase("Exhala",6,"out",440);if(!bRun)return}
+    $("#bText").textContent="Muy bien";$("#bCount").textContent="✓";bRun=null;$("#bStart").disabled=false;setTimeout(()=>goStep(4),1500)})()}
+$("#bStart").onclick=breathe;
+$("#bSkip").onclick=()=>{if(bRun){clearInterval(bRun.id);bRun=null}$("#bStart").disabled=false;goStep(4)};
+$("#before").addEventListener("input",e=>$("#beforeV").textContent=e.target.value);
+$("#after").addEventListener("input",e=>$("#afterV").textContent=e.target.value);
+function renderLog(){const L=store.get("ae_registros",[]);$("#logList").innerHTML=L.slice(-5).reverse().map(r=>`<div>📅 ${r.f} · ${r.m} · antes <b>${r.a}</b> → después <b>${r.d}</b>${r.p?` · “${r.p.replace(/[<>&]/g,"")}”`:""}</div>`).join("")}
+$("#saveLog").onclick=()=>{const L=store.get("ae_registros",[]);const ml={ansiedad:"ansiedad",estres:"estrés",bienestar:"bienestar"}[mood];
+  L.push({f:new Date().toLocaleDateString("es"),m:ml,a:$("#before").value,d:$("#after").value,p:$("#phraseOwn").value.trim()});store.set("ae_registros",L.slice(-50));renderLog();
+  if($("#phraseOwn").value.trim()){state.phrase=$("#phraseOwn").value.trim();$("#phrase").value=state.phrase}toast("Registro guardado en este dispositivo ✔")};
+
+/* =========================================================
+   CANCIONES, TABLA, CONTACTO, RADIO
+   ========================================================= */
+$("#songGrid").innerHTML=SONGS.map(s=>`<div class="card song reveal"><div class="cover">${s.e}</div><h3>${s.t}</h3><p class="small muted" style="margin:0">${s.d}</p><div class="btns">${s.yt?`<a class="btn sm" href="${s.yt}" target="_blank" rel="noopener">${/youtube/.test(s.yt)?"▶ YouTube":"Abrir ↗"}</a>`:""}${s.sp?`<a class="btn green sm" href="${s.sp}" target="_blank" rel="noopener">Spotify</a>`:""}</div></div>`).join("");
+$("#toneTable").innerHTML=TONES.map(([h,o,a])=>`<tr><td><b>${h} Hz</b></td><td>${o}</td><td>${a}</td></tr>`).join("");
+$$("[data-copy]").forEach(b=>b.onclick=()=>copy(b.dataset.copy));
+$("#waHelp").href=`https://wa.me/${WA}?text=${encodeURIComponent("Hola, Alpinista Emocional. Me gustaría recibir orientación sobre los recursos gratuitos.")}`;
+$("#waSupport").href=`https://wa.me/${WA}?text=${encodeURIComponent("Hola, Alpinista Emocional. Quisiera saber cómo apoyar voluntariamente su labor.")}`;
+let radioAudio=null,radioOn=false;
+$("#radioPlay").onclick=()=>{const card=$("#radioCard");radioOn=!radioOn;card.classList.toggle("playing",radioOn);$("#radioPlay").textContent=radioOn?"❚❚ Detener radio":"▶ Reproducir radio";
+  if(RADIO_STREAM){if(!radioAudio){radioAudio=new Audio(RADIO_STREAM);radioAudio.preload="none";radioAudio.volume=.8}$("#radioVolWrap").style.display="block";
+    if(radioOn){radioAudio.src=RADIO_STREAM;radioAudio.play().catch(()=>toast("No se pudo iniciar la radio"))}else{radioAudio.pause();radioAudio.removeAttribute("src");radioAudio.load()}}
+  else{const z=$("#zeno");if(radioOn){z.src=ZENO_EMBED;z.style.display="block"}else{z.src="about:blank";z.style.display="none"}}};
+$("#radioVol").addEventListener("input",e=>{if(radioAudio)radioAudio.volume=e.target.value/100});
+
+/* =========================================================
+   VISUALES REACTIVOS AL SONIDO
+   ========================================================= */
+const fdata=new Uint8Array(1024),tdata=new Uint8Array(2048);
+let LV=0,BASS=0,MID=0,HIGH=0,peakHold=0;
+function readAudio(){if(!ANALYSER||!anyPlaying()){LV*=.92;BASS*=.92;MID*=.92;HIGH*=.92;return}
+  ANALYSER.getByteFrequencyData(fdata);ANALYSER.getByteTimeDomainData(tdata);
+  const band=(a,b)=>{let s=0;for(let i=a;i<b;i++)s+=fdata[i];return s/(b-a)/255};
+  const b=band(1,12),m=band(12,90),h=band(90,400);
+  BASS+= (b-BASS)*.3;MID+=(m-MID)*.3;HIGH+=(h-HIGH)*.3;
+  let rms=0;for(let i=0;i<tdata.length;i+=4){const x=(tdata[i]-128)/128;rms+=x*x}rms=Math.sqrt(rms/(tdata.length/4));
+  const target=clamp(rms*4.5+b*.4,0,1);LV+=(target-LV)*(target>LV?.35:.08)}
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* fondo global */
+const bg=$("#bgfx"),bx=bg.getContext("2d");let BW=0,BH=0;const motes=[];
+function bgSize(){BW=bg.width=innerWidth;BH=bg.height=innerHeight}bgSize();addEventListener("resize",bgSize);
+for(let i=0;i<46;i++)motes.push({x:Math.random(),y:Math.random(),r:rnd(1,3.5),s:rnd(.2,.8),h:Math.random()<.5?199:152});
+function drawBg(t){bx.clearRect(0,0,BW,BH);const g=bx.createLinearGradient(0,0,BW,BH);g.addColorStop(0,"#f0f9ff");g.addColorStop(.5,"#ffffff");g.addColorStop(1,"#f0fdf4");bx.fillStyle=g;bx.fillRect(0,0,BW,BH);
+  const cols=[["rgba(56,189,248,","0.16"],["rgba(52,211,153,","0.14"],["rgba(34,211,238,","0.12"]];
+  cols.forEach(([c,a],k)=>{bx.beginPath();const base=BH*(.62+k*.1),amp=26+k*10+LV*90*(1-k*.2),f=.0018+k*.0007,sp=t*.00025*(k+1);bx.moveTo(0,BH);
+    for(let x=0;x<=BW;x+=16){bx.lineTo(x,base+Math.sin(x*f+sp)*amp+Math.sin(x*f*2.3-sp*1.6)*amp*.35)}bx.lineTo(BW,BH);bx.closePath();bx.fillStyle=c+(+a+LV*.12)+")";bx.fill()});
+  motes.forEach(m=>{m.y-=(.00025+LV*.0025)*m.s*(reduce?0:1);if(m.y<-.02){m.y=1.02;m.x=Math.random()}const x=m.x*BW+Math.sin(t*.0005+m.y*8)*14,y=m.y*BH,r=m.r*(1+LV*1.5);
+    bx.beginPath();bx.arc(x,y,r,0,7);bx.fillStyle=`hsla(${m.h},85%,55%,${.25+LV*.45})`;bx.fill()})}
+/* escenario del estudio (formato vertical 9:16) */
+const cv=$("#stage"),cx=cv.getContext("2d"),W=cv.width,H=cv.height;const rings=[],sparks=[];let lastBass=0;
+for(let i=0;i<70;i++)sparks.push({x:Math.random()*W,y:Math.random()*H,v:rnd(.3,1.4),r:rnd(1,3)});
+function mountain(seed,base,amp,col,t,sway){cx.beginPath();cx.moveTo(0,H);for(let x=0;x<=W;x+=12){const y=base-Math.abs(Math.sin((x+seed)*.006))*amp-Math.sin((x+seed*2)*.017)*amp*.25-Math.sin(t*.0004+x*.01)*sway;cx.lineTo(x,y)}cx.lineTo(W,H);cx.closePath();cx.fillStyle=col;cx.fill()}
+function wrapText(txt,maxW){const words=txt.split(/\s+/),lines=[];let l="";words.forEach(w=>{const tt=l?l+" "+w:w;if(cx.measureText(tt).width>maxW&&l){lines.push(l);l=w}else l=tt});if(l)lines.push(l);return lines}
+function drawStage(t){const c=CAMPS[state.camp];
+  const g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,"#bae6fd");g.addColorStop(.45,"#e0f7ff");g.addColorStop(.75,"#ecfdf5");g.addColorStop(1,"#bbf7d0");cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  // halo
+  const ox=W/2,oy=H*.34,R=150*(1+BASS*.35+LV*.15);
+  const hg=cx.createRadialGradient(ox,oy,0,ox,oy,R*2.6);hg.addColorStop(0,"rgba(255,255,255,1)");hg.addColorStop(.35,`rgba(125,211,252,${.55+LV*.4})`);hg.addColorStop(.7,`rgba(110,231,183,${.25+LV*.3})`);hg.addColorStop(1,"rgba(255,255,255,0)");cx.fillStyle=hg;cx.fillRect(0,0,W,H);
+  // anillos al ritmo
+  if(BASS-lastBass>.05&&rings.length<8)rings.push({r:R,a:.8});lastBass=BASS;
+  for(let i=rings.length-1;i>=0;i--){const q=rings[i];q.r+=4+LV*6;q.a*=.965;cx.beginPath();cx.arc(ox,oy,q.r,0,7);cx.strokeStyle=`rgba(14,165,233,${q.a})`;cx.lineWidth=3;cx.stroke();if(q.a<.03)rings.splice(i,1)}
+  // espectro radial
+  const N=120;for(let i=0;i<N;i++){const k=Math.floor(2+Math.pow(i/N,1.6)*300),val=(ANALYSER&&anyPlaying()?fdata[k]/255:0.05+Math.sin(t*.002+i*.3)*.03),a=i/N*Math.PI*2-Math.PI/2,len=10+val*150;
+    const x1=ox+Math.cos(a)*(R*.82),y1=oy+Math.sin(a)*(R*.82),x2=ox+Math.cos(a)*(R*.82+len),y2=oy+Math.sin(a)*(R*.82+len);
+    cx.strokeStyle=`hsl(${195-i/N*55+val*20},90%,${48+val*12}%)`;cx.lineWidth=4;cx.lineCap="round";cx.beginPath();cx.moveTo(x1,y1);cx.lineTo(x2,y2);cx.stroke()}
+  // orbe
+  const og=cx.createRadialGradient(ox-R*.25,oy-R*.3,R*.1,ox,oy,R*.8);og.addColorStop(0,"#ffffff");og.addColorStop(.5,"#7dd3fc");og.addColorStop(1,"#10b981");cx.beginPath();cx.arc(ox,oy,R*.8,0,7);cx.fillStyle=og;cx.shadowColor="rgba(56,189,248,.8)";cx.shadowBlur=30+LV*60;cx.fill();cx.shadowBlur=0;
+  cx.fillStyle="#fff";cx.textAlign="center";cx.font="700 64px Fraunces, Georgia, serif";cx.fillText(c.hz,ox,oy+10);cx.font="800 24px Nunito, sans-serif";cx.fillText("Hz"+(state.beat?" · "+state.beat+" Hz binaural":""),ox,oy+46);
+  // onda
+  cx.beginPath();const wy=H*.6;for(let i=0;i<W;i+=4){const s=ANALYSER&&anyPlaying()?(tdata[Math.floor(i/W*1024)]-128)/128:Math.sin(i*.02+t*.003)*.05;const y=wy+s*120*(1+LV);i?cx.lineTo(i,y):cx.moveTo(i,y)}cx.strokeStyle="rgba(255,255,255,.95)";cx.lineWidth=3;cx.shadowColor="#38bdf8";cx.shadowBlur=12;cx.stroke();cx.shadowBlur=0;
+  // montañas
+  mountain(100,H*.80,170,"rgba(125,211,252,.85)",t,6+MID*20);mountain(400,H*.86,150,"rgba(52,211,153,.85)",t,4+MID*14);mountain(800,H*.93,110,"rgba(16,185,129,.95)",t,2+MID*8);
+  // chispas
+  sparks.forEach(s=>{s.y-=s.v*(1+LV*5);if(s.y<0){s.y=H;s.x=Math.random()*W}cx.beginPath();cx.arc(s.x+Math.sin(t*.002+s.y*.02)*6,s.y,s.r*(1+HIGH*3),0,7);cx.fillStyle=`rgba(255,255,255,${.5+HIGH})`;cx.fill()});
+  // textos
+  cx.textAlign="center";cx.fillStyle="#0b3553";cx.font="800 26px Nunito, sans-serif";cx.fillText(`${c.o.toUpperCase()} MONTAÑA · ${c.m.toUpperCase()}`,W/2,80);
+  cx.font="700 38px Fraunces, Georgia, serif";cx.fillText(`Campamento ${c.n}`,W/2,128);
+  cx.font="700 46px Fraunces, Georgia, serif";const lines=wrapText(state.phrase||"",W-110);const el=(performance.now()-state.animT)/1000;let wordIdx=0;
+  lines.forEach((ln,li)=>{const y=H*.69+li*58;if(state.anim){const words=ln.split(" ");let x0=W/2-cx.measureText(ln).width/2;cx.textAlign="left";
+      words.forEach(w=>{const k=clamp((el-wordIdx*.28)/.6,0,1);wordIdx++;cx.globalAlpha=k;cx.fillStyle="#0b3553";cx.fillText(w,x0,y+(1-k)*30-Math.sin(t*.003+wordIdx)*LV*6);x0+=cx.measureText(w+" ").width});cx.globalAlpha=1;cx.textAlign="center";if(el>wordIdx*.28+6)state.animT=performance.now()}
+    else{cx.fillStyle="#0b3553";cx.fillText(ln,W/2,y)}});
+  cx.fillStyle="#ffffff";cx.font="800 30px Nunito, sans-serif";cx.fillText(state.mark||"",W/2,H-110);cx.font="700 24px Nunito, sans-serif";cx.fillText("Alpinista Emocional FM",W/2,H-70);
+}
+/* mini visualizador */
+const mc=$("#miniCv"),mx=mc.getContext("2d");
+function drawMini(){mx.clearRect(0,0,140,56);for(let i=0;i<14;i++){const v=ANALYSER?fdata[3+i*12]/255:0,h=6+v*46;const gr=mx.createLinearGradient(0,56,0,0);gr.addColorStop(0,"#0ea5e9");gr.addColorStop(1,"#34d399");mx.fillStyle=gr;mx.fillRect(i*10,56-h,7,h)}}
+let stageVisible=true;new IntersectionObserver(e=>stageVisible=e[0].isIntersecting).observe(cv);
+const root=document.documentElement;
+function loop(t){readAudio();root.style.setProperty("--lvl",LV.toFixed(3));if(!document.hidden){drawBg(t);if(stageVisible||recorder)drawStage(t);if(anyPlaying())drawMini()}requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+
+/* =========================================================
+   NAVEGACIÓN, APARICIÓN Y DETALLES
+   ========================================================= */
+const burger=$("#burger"),menu=$("#menu");
+burger.onclick=()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)};
+$$("#menu a").forEach(a=>a.onclick=()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded",false)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+$$(".reveal").forEach(el=>io.observe(el));
+const secIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$("#menu a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-45% 0px -50% 0px"});
+$$("main section[id]").forEach(s=>secIO.observe(s));
+$("#yr").textContent=new Date().getFullYear();
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&AC&&AC.state!=="running"&&anyPlaying())AC.resume()});
+</script>
+</body>
+</html>
